@@ -1,0 +1,33 @@
+0 normal 90 sweep 120 greedy 90 fallbacks 0
+0 drone_lost 90 sweep 120 greedy 90 fallbacks 0
+1 normal 77 sweep 73 greedy 73 fallbacks 0
+1 drone_lost 77 sweep 73 greedy 73 fallbacks 0
+2 normal 111 sweep 142 greedy 143 fallbacks 0
+2 drone_lost 145 sweep 142 greedy 149 fallbacks 0
+{
+ "sweep/normal": {
+  "n": 100,
+  "all_found": 100,
+  "median_time": 117.5,
+  "mean_time": 119.8
+ },
+ "sweep/drone_lost": {
+  "n": 100,
+  "all_found": 58,
+  "median_time": 116.0,
+  "mean_time": 115.9
+ },
+ "greedy/normal": {
+  "n": 100,
+  "all_found": 100,
+  "median_time": 104.0,
+  "mean_time": 105.6
+ },
+ "greedy/drone_lost": {
+  "n": 100,
+  "all_found": 100,
+  "median_time": 114.0,
+  "mean_time": 115.5
+ }
+}
+{'n_both': 100, 'greedy_faster': 65, 'median_saving': 12.0} {'n_both': 58, 'greedy_faster': 30, 'median_saving': 3.0}

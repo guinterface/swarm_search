@@ -1,0 +1,45 @@
+{
+ "seed": 17,
+ "sim_time": 99.91,
+ "wall_time": 12.96,
+ "realtime_factor": 7.7,
+ "steps": 24977,
+ "all_plans_done": true,
+ "plans_done_at": 98.9039999999509,
+ "wall_contacts": 0,
+ "first_wall_contacts": [],
+ "drone_contacts": 0,
+ "floor_contacts_after_3s": 0,
+ "max_alt_err": 0.041,
+ "max_xy_track_err": 0.159,
+ "min_drone_dist": 1.0,
+ "blocks": [
+  [
+   0,
+   1,
+   2
+  ],
+  [
+   3,
+   7,
+   6
+  ],
+  [
+   5,
+   4,
+   8
+  ],
+  [
+   9,
+   10,
+   11
+  ]
+ ],
+ "moment_ctrl_max": 100.0,
+ "path_lengths_m": [
+  35.5,
+  59.0,
+  64.5,
+  51.0
+ ]
+}

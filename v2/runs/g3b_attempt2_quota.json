@@ -1,0 +1,4780 @@
+{
+ "seeds": [
+  110,
+  150
+ ],
+ "summary": {
+  "llm/changed": {
+   "n": 40,
+   "median": 77.0,
+   "complete": 39,
+   "contacts": 0,
+   "err_mean": 0.097,
+   "err_max": 0.679,
+   "found_by_180s": 39
+  },
+  "llm/changed+lost": {
+   "n": 40,
+   "median": 92.0,
+   "complete": 39,
+   "contacts": 0,
+   "err_mean": 0.107,
+   "err_max": 0.631,
+   "found_by_180s": 39
+  }
+ },
+ "rows": [
+  {
+   "seed": 110,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 96.0,
+   "reported": 6,
+   "sim_time": 96.0,
+   "wall_time": 313.3,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.078,
+   "err_max": 0.228,
+   "llm_calls": 18,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       23,
+       22
+      ],
+      [
+       24,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       29
+      ],
+      [
+       33,
+       30
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       16,
+       11
+      ],
+      [
+       17,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 110,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 111.0,
+   "reported": 6,
+   "sim_time": 111.0,
+   "wall_time": 307.4,
+   "rt": 0.4,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.103,
+   "err_max": 0.196,
+   "llm_calls": 22,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       23,
+       22
+      ],
+      [
+       24,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       29
+      ],
+      [
+       33,
+       30
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       16,
+       11
+      ],
+      [
+       17,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 111,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 77.0,
+   "reported": 6,
+   "sim_time": 77.0,
+   "wall_time": 308.1,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.111,
+   "err_max": 0.431,
+   "llm_calls": 23,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       23
+      ],
+      [
+       33,
+       24
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       35,
+       22
+      ],
+      [
+       36,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 111,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 106.0,
+   "reported": 6,
+   "sim_time": 106.0,
+   "wall_time": 309.1,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.107,
+   "err_max": 0.269,
+   "llm_calls": 25,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       23
+      ],
+      [
+       33,
+       24
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       35,
+       22
+      ],
+      [
+       36,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 112,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 110.0,
+   "reported": 6,
+   "sim_time": 110.0,
+   "wall_time": 324.9,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.081,
+   "err_max": 0.346,
+   "llm_calls": 25,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       42,
+       11
+      ],
+      [
+       43,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       5
+      ],
+      [
+       22,
+       6
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       26,
+       11
+      ],
+      [
+       27,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 112,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 111.0,
+   "reported": 6,
+   "sim_time": 111.0,
+   "wall_time": 314.1,
+   "rt": 0.4,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.07,
+   "err_max": 0.242,
+   "llm_calls": 23,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       42,
+       11
+      ],
+      [
+       43,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       5
+      ],
+      [
+       22,
+       6
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       26,
+       11
+      ],
+      [
+       27,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 113,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 64.0,
+   "reported": 6,
+   "sim_time": 64.0,
+   "wall_time": 252.5,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.088,
+   "err_max": 0.198,
+   "llm_calls": 19,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       18,
+       11
+      ],
+      [
+       19,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       40,
+       11
+      ],
+      [
+       41,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       27
+      ],
+      [
+       22,
+       28
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 113,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 77.0,
+   "reported": 6,
+   "sim_time": 77.0,
+   "wall_time": 259.7,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.13,
+   "err_max": 0.328,
+   "llm_calls": 19,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       18,
+       11
+      ],
+      [
+       19,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       40,
+       11
+      ],
+      [
+       41,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       27
+      ],
+      [
+       22,
+       28
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 114,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 67.0,
+   "reported": 6,
+   "sim_time": 67.0,
+   "wall_time": 301.6,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.112,
+   "err_max": 0.238,
+   "llm_calls": 20,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       25,
+       11
+      ],
+      [
+       26,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       31,
+       22
+      ],
+      [
+       32,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       19
+      ],
+      [
+       33,
+       20
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 114,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 101.0,
+   "reported": 6,
+   "sim_time": 101.0,
+   "wall_time": 357.4,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.129,
+   "err_max": 0.464,
+   "llm_calls": 24,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       25,
+       11
+      ],
+      [
+       26,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       31,
+       22
+      ],
+      [
+       32,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       19
+      ],
+      [
+       33,
+       20
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 115,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 46.0,
+   "reported": 6,
+   "sim_time": 46.0,
+   "wall_time": 185.8,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.097,
+   "err_max": 0.351,
+   "llm_calls": 14,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       35,
+       11
+      ],
+      [
+       36,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       14,
+       22
+      ],
+      [
+       15,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       39,
+       22
+      ],
+      [
+       40,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 115,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 72.0,
+   "reported": 6,
+   "sim_time": 72.0,
+   "wall_time": 296.2,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.083,
+   "err_max": 0.308,
+   "llm_calls": 20,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       35,
+       11
+      ],
+      [
+       36,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       14,
+       22
+      ],
+      [
+       15,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       39,
+       22
+      ],
+      [
+       40,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 116,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 72.0,
+   "reported": 6,
+   "sim_time": 72.0,
+   "wall_time": 247.8,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.049,
+   "err_max": 0.087,
+   "llm_calls": 17,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       28,
+       22
+      ],
+      [
+       29,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       3
+      ],
+      [
+       33,
+       4
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       2,
+       11
+      ],
+      [
+       3,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 116,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 76.0,
+   "reported": 6,
+   "sim_time": 76.0,
+   "wall_time": 237.4,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.043,
+   "err_max": 0.098,
+   "llm_calls": 16,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       28,
+       22
+      ],
+      [
+       29,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       3
+      ],
+      [
+       33,
+       4
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       2,
+       11
+      ],
+      [
+       3,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 117,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 74.0,
+   "reported": 6,
+   "sim_time": 74.0,
+   "wall_time": 296.7,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.101,
+   "err_max": 0.236,
+   "llm_calls": 20,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       18,
+       11
+      ],
+      [
+       19,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       30
+      ],
+      [
+       33,
+       31
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 117,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 93.0,
+   "reported": 6,
+   "sim_time": 93.0,
+   "wall_time": 305.8,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.092,
+   "err_max": 0.131,
+   "llm_calls": 22,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       18,
+       11
+      ],
+      [
+       19,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       8
+      ],
+      [
+       11,
+       9
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       30
+      ],
+      [
+       33,
+       31
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 118,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 59.0,
+   "reported": 6,
+   "sim_time": 59.0,
+   "wall_time": 240.8,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.116,
+   "err_max": 0.288,
+   "llm_calls": 17,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       18
+      ],
+      [
+       33,
+       19
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       4,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       23,
+       11
+      ],
+      [
+       24,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 118,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 69.0,
+   "reported": 6,
+   "sim_time": 69.0,
+   "wall_time": 263.7,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.106,
+   "err_max": 0.201,
+   "llm_calls": 19,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       18
+      ],
+      [
+       33,
+       19
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       4,
+       11
+      ],
+      [
+       5,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       23,
+       11
+      ],
+      [
+       24,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 119,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 107.0,
+   "reported": 6,
+   "sim_time": 107.0,
+   "wall_time": 418.4,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.063,
+   "err_max": 0.174,
+   "llm_calls": 29,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       16,
+       22
+      ],
+      [
+       17,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       31
+      ],
+      [
+       22,
+       32
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 119,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 104.0,
+   "reported": 6,
+   "sim_time": 104.0,
+   "wall_time": 321.2,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.119,
+   "err_max": 0.421,
+   "llm_calls": 21,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       16,
+       22
+      ],
+      [
+       17,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       6
+      ],
+      [
+       11,
+       7
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       31
+      ],
+      [
+       22,
+       32
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 120,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 33.0,
+   "reported": 6,
+   "sim_time": 33.0,
+   "wall_time": 170.2,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.072,
+   "err_max": 0.13,
+   "llm_calls": 12,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       22,
+       28
+      ],
+      [
+       22,
+       29
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       13
+      ],
+      [
+       22,
+       14
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       19,
+       22
+      ],
+      [
+       20,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 120,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 33.0,
+   "reported": 6,
+   "sim_time": 33.0,
+   "wall_time": 180.8,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.072,
+   "err_max": 0.13,
+   "llm_calls": 12,
+   "llm_fallbacks": 0,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       22,
+       28
+      ],
+      [
+       22,
+       29
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       13
+      ],
+      [
+       22,
+       14
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       19,
+       22
+      ],
+      [
+       20,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 121,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 99.0,
+   "reported": 6,
+   "sim_time": 99.0,
+   "wall_time": 361.4,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.08,
+   "err_max": 0.211,
+   "llm_calls": 26,
+   "llm_fallbacks": 8,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       38,
+       22
+      ],
+      [
+       39,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       17
+      ],
+      [
+       33,
+       18
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       19,
+       22
+      ],
+      [
+       20,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 121,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 97.0,
+   "reported": 6,
+   "sim_time": 97.0,
+   "wall_time": 295.9,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.055,
+   "err_max": 0.162,
+   "llm_calls": 21,
+   "llm_fallbacks": 6,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       38,
+       22
+      ],
+      [
+       39,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       17
+      ],
+      [
+       33,
+       18
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       19,
+       22
+      ],
+      [
+       20,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 122,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 74.0,
+   "reported": 6,
+   "sim_time": 74.0,
+   "wall_time": 253.0,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.071,
+   "err_max": 0.121,
+   "llm_calls": 18,
+   "llm_fallbacks": 7,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       28,
+       11
+      ],
+      [
+       29,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       5
+      ],
+      [
+       22,
+       6
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       9,
+       22
+      ],
+      [
+       10,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 122,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 104.0,
+   "reported": 6,
+   "sim_time": 104.0,
+   "wall_time": 301.7,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.069,
+   "err_max": 0.154,
+   "llm_calls": 23,
+   "llm_fallbacks": 14,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       28,
+       11
+      ],
+      [
+       29,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       5
+      ],
+      [
+       22,
+       6
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       9,
+       22
+      ],
+      [
+       10,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 123,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 69.0,
+   "reported": 6,
+   "sim_time": 69.0,
+   "wall_time": 229.9,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.153,
+   "err_max": 0.486,
+   "llm_calls": 16,
+   "llm_fallbacks": 13,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       27
+      ],
+      [
+       33,
+       28
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       28
+      ],
+      [
+       22,
+       29
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       3
+      ],
+      [
+       22,
+       4
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 123,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 107.0,
+   "reported": 6,
+   "sim_time": 107.0,
+   "wall_time": 408.9,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.074,
+   "err_max": 0.163,
+   "llm_calls": 25,
+   "llm_fallbacks": 25,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       27
+      ],
+      [
+       33,
+       28
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       28
+      ],
+      [
+       22,
+       29
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       3
+      ],
+      [
+       22,
+       4
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 124,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 86.0,
+   "reported": 6,
+   "sim_time": 86.0,
+   "wall_time": 527.4,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.118,
+   "err_max": 0.24,
+   "llm_calls": 35,
+   "llm_fallbacks": 35,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       7,
+       22
+      ],
+      [
+       8,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       13,
+       22
+      ],
+      [
+       14,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       14
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 124,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 86.0,
+   "reported": 6,
+   "sim_time": 86.0,
+   "wall_time": 436.9,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.206,
+   "err_max": 0.429,
+   "llm_calls": 29,
+   "llm_fallbacks": 29,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       7,
+       22
+      ],
+      [
+       8,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       13,
+       22
+      ],
+      [
+       14,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       13
+      ],
+      [
+       11,
+       14
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 125,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 52.0,
+   "reported": 6,
+   "sim_time": 52.0,
+   "wall_time": 353.8,
+   "rt": 0.1,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.107,
+   "err_max": 0.277,
+   "llm_calls": 23,
+   "llm_fallbacks": 23,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       2
+      ],
+      [
+       33,
+       3
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       29
+      ],
+      [
+       33,
+       30
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       3,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 125,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 52.0,
+   "reported": 6,
+   "sim_time": 52.0,
+   "wall_time": 294.0,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.107,
+   "err_max": 0.277,
+   "llm_calls": 23,
+   "llm_fallbacks": 23,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       2
+      ],
+      [
+       33,
+       3
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       29
+      ],
+      [
+       33,
+       30
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       3,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 126,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 49.0,
+   "reported": 6,
+   "sim_time": 49.0,
+   "wall_time": 286.8,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.058,
+   "err_max": 0.223,
+   "llm_calls": 16,
+   "llm_fallbacks": 16,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       15
+      ],
+      [
+       33,
+       16
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       1
+      ],
+      [
+       33,
+       2
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 126,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 48.0,
+   "reported": 6,
+   "sim_time": 48.0,
+   "wall_time": 242.2,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.112,
+   "err_max": 0.428,
+   "llm_calls": 16,
+   "llm_fallbacks": 16,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       15
+      ],
+      [
+       33,
+       16
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       1
+      ],
+      [
+       33,
+       2
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 127,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 103.0,
+   "reported": 6,
+   "sim_time": 103.0,
+   "wall_time": 554.3,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.106,
+   "err_max": 0.378,
+   "llm_calls": 42,
+   "llm_fallbacks": 42,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       2
+      ],
+      [
+       33,
+       3
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       27,
+       22
+      ],
+      [
+       28,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 127,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 88.0,
+   "reported": 6,
+   "sim_time": 88.0,
+   "wall_time": 373.6,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.147,
+   "err_max": 0.449,
+   "llm_calls": 25,
+   "llm_fallbacks": 25,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       2
+      ],
+      [
+       33,
+       3
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       27,
+       22
+      ],
+      [
+       28,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 128,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 69.0,
+   "reported": 6,
+   "sim_time": 69.0,
+   "wall_time": 296.0,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.161,
+   "err_max": 0.679,
+   "llm_calls": 19,
+   "llm_fallbacks": 19,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       26,
+       22
+      ],
+      [
+       27,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       17
+      ],
+      [
+       33,
+       18
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       26,
+       11
+      ],
+      [
+       27,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 128,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 69.0,
+   "reported": 6,
+   "sim_time": 69.0,
+   "wall_time": 291.3,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.077,
+   "err_max": 0.161,
+   "llm_calls": 18,
+   "llm_fallbacks": 18,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       26,
+       22
+      ],
+      [
+       27,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       17
+      ],
+      [
+       33,
+       18
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       26,
+       11
+      ],
+      [
+       27,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 129,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 69.0,
+   "reported": 6,
+   "sim_time": 69.0,
+   "wall_time": 378.0,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.105,
+   "err_max": 0.363,
+   "llm_calls": 29,
+   "llm_fallbacks": 29,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       1,
+       22
+      ],
+      [
+       2,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       7
+      ],
+      [
+       33,
+       8
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       23
+      ],
+      [
+       33,
+       24
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 129,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 69.0,
+   "reported": 6,
+   "sim_time": 69.0,
+   "wall_time": 363.5,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.105,
+   "err_max": 0.363,
+   "llm_calls": 26,
+   "llm_fallbacks": 26,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       1,
+       22
+      ],
+      [
+       2,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       7
+      ],
+      [
+       33,
+       8
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       23
+      ],
+      [
+       33,
+       24
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 130,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 125.0,
+   "reported": 6,
+   "sim_time": 125.0,
+   "wall_time": 606.0,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.061,
+   "err_max": 0.155,
+   "llm_calls": 43,
+   "llm_fallbacks": 43,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       23,
+       22
+      ],
+      [
+       24,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       7
+      ],
+      [
+       22,
+       8
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       12,
+       11
+      ],
+      [
+       13,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 130,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 147.0,
+   "reported": 6,
+   "sim_time": 147.0,
+   "wall_time": 721.8,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.125,
+   "err_max": 0.409,
+   "llm_calls": 48,
+   "llm_fallbacks": 48,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       23,
+       22
+      ],
+      [
+       24,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       7
+      ],
+      [
+       22,
+       8
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       12,
+       11
+      ],
+      [
+       13,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 131,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 97.0,
+   "reported": 6,
+   "sim_time": 97.0,
+   "wall_time": 363.9,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.222,
+   "err_max": 0.526,
+   "llm_calls": 27,
+   "llm_fallbacks": 27,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       1,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       15
+      ],
+      [
+       11,
+       16
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       20,
+       11
+      ],
+      [
+       21,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 131,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 104.0,
+   "reported": 6,
+   "sim_time": 104.0,
+   "wall_time": 406.8,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.228,
+   "err_max": 0.54,
+   "llm_calls": 26,
+   "llm_fallbacks": 26,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       1,
+       11
+      ],
+      [
+       2,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       15
+      ],
+      [
+       11,
+       16
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       20,
+       11
+      ],
+      [
+       21,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 132,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 71.0,
+   "reported": 6,
+   "sim_time": 71.0,
+   "wall_time": 303.0,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.061,
+   "err_max": 0.185,
+   "llm_calls": 23,
+   "llm_fallbacks": 23,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       22,
+       27
+      ],
+      [
+       22,
+       28
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       28,
+       11
+      ],
+      [
+       29,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       13
+      ],
+      [
+       22,
+       14
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 132,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 91.0,
+   "reported": 6,
+   "sim_time": 91.0,
+   "wall_time": 357.4,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.055,
+   "err_max": 0.161,
+   "llm_calls": 24,
+   "llm_fallbacks": 24,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       22,
+       27
+      ],
+      [
+       22,
+       28
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       28,
+       11
+      ],
+      [
+       29,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       13
+      ],
+      [
+       22,
+       14
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 133,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 75.0,
+   "reported": 6,
+   "sim_time": 75.0,
+   "wall_time": 414.8,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.093,
+   "err_max": 0.339,
+   "llm_calls": 28,
+   "llm_fallbacks": 28,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       20
+      ],
+      [
+       33,
+       21
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       30,
+       11
+      ],
+      [
+       31,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       35,
+       11
+      ],
+      [
+       36,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 133,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 123.0,
+   "reported": 6,
+   "sim_time": 123.0,
+   "wall_time": 490.4,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.096,
+   "err_max": 0.381,
+   "llm_calls": 35,
+   "llm_fallbacks": 35,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       20
+      ],
+      [
+       33,
+       21
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       30,
+       11
+      ],
+      [
+       31,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       35,
+       11
+      ],
+      [
+       36,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 134,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 34.0,
+   "reported": 6,
+   "sim_time": 34.0,
+   "wall_time": 191.2,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.21,
+   "err_max": 0.409,
+   "llm_calls": 15,
+   "llm_fallbacks": 15,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       5
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       16
+      ],
+      [
+       22,
+       17
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 134,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 34.0,
+   "reported": 6,
+   "sim_time": 34.0,
+   "wall_time": 241.3,
+   "rt": 0.1,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.21,
+   "err_max": 0.409,
+   "llm_calls": 15,
+   "llm_fallbacks": 15,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       11,
+       4
+      ],
+      [
+       11,
+       5
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       6,
+       11
+      ],
+      [
+       7,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       16
+      ],
+      [
+       22,
+       17
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 135,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 81.0,
+   "reported": 6,
+   "sim_time": 81.0,
+   "wall_time": 430.4,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.078,
+   "err_max": 0.204,
+   "llm_calls": 31,
+   "llm_fallbacks": 31,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       6
+      ],
+      [
+       33,
+       7
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       16,
+       22
+      ],
+      [
+       17,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       24
+      ],
+      [
+       11,
+       25
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 135,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 90.0,
+   "reported": 6,
+   "sim_time": 90.0,
+   "wall_time": 365.7,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.088,
+   "err_max": 0.201,
+   "llm_calls": 28,
+   "llm_fallbacks": 28,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       6
+      ],
+      [
+       33,
+       7
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       16,
+       22
+      ],
+      [
+       17,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       24
+      ],
+      [
+       11,
+       25
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 136,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 69.0,
+   "reported": 6,
+   "sim_time": 69.0,
+   "wall_time": 355.6,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.07,
+   "err_max": 0.187,
+   "llm_calls": 22,
+   "llm_fallbacks": 22,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       37,
+       11
+      ],
+      [
+       38,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       9
+      ],
+      [
+       33,
+       10
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       16
+      ],
+      [
+       11,
+       17
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 136,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 147.0,
+   "reported": 6,
+   "sim_time": 147.0,
+   "wall_time": 730.5,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.081,
+   "err_max": 0.294,
+   "llm_calls": 53,
+   "llm_fallbacks": 53,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       37,
+       11
+      ],
+      [
+       38,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       9
+      ],
+      [
+       33,
+       10
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       16
+      ],
+      [
+       11,
+       17
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 137,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 69.0,
+   "reported": 6,
+   "sim_time": 69.0,
+   "wall_time": 475.8,
+   "rt": 0.1,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.077,
+   "err_max": 0.151,
+   "llm_calls": 30,
+   "llm_fallbacks": 30,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       22,
+       4
+      ],
+      [
+       22,
+       5
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       24,
+       11
+      ],
+      [
+       25,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       14
+      ],
+      [
+       33,
+       15
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 137,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 81.0,
+   "reported": 6,
+   "sim_time": 81.0,
+   "wall_time": 475.5,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.09,
+   "err_max": 0.204,
+   "llm_calls": 31,
+   "llm_fallbacks": 31,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       22,
+       4
+      ],
+      [
+       22,
+       5
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       24,
+       11
+      ],
+      [
+       25,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       14
+      ],
+      [
+       33,
+       15
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 138,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 80.0,
+   "reported": 6,
+   "sim_time": 80.0,
+   "wall_time": 296.1,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.146,
+   "err_max": 0.378,
+   "llm_calls": 21,
+   "llm_fallbacks": 21,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       29,
+       22
+      ],
+      [
+       30,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       3
+      ],
+      [
+       33,
+       4
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       15,
+       22
+      ],
+      [
+       16,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 138,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 106.0,
+   "reported": 6,
+   "sim_time": 106.0,
+   "wall_time": 359.3,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.171,
+   "err_max": 0.547,
+   "llm_calls": 24,
+   "llm_fallbacks": 24,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       29,
+       22
+      ],
+      [
+       30,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       3
+      ],
+      [
+       33,
+       4
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       15,
+       22
+      ],
+      [
+       16,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 139,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 47.0,
+   "reported": 6,
+   "sim_time": 47.0,
+   "wall_time": 354.6,
+   "rt": 0.1,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.129,
+   "err_max": 0.372,
+   "llm_calls": 23,
+   "llm_fallbacks": 23,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       9,
+       22
+      ],
+      [
+       10,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       12
+      ],
+      [
+       11,
+       13
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       31
+      ],
+      [
+       22,
+       32
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 139,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 47.0,
+   "reported": 6,
+   "sim_time": 47.0,
+   "wall_time": 245.0,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.095,
+   "err_max": 0.231,
+   "llm_calls": 16,
+   "llm_fallbacks": 16,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       9,
+       22
+      ],
+      [
+       10,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       12
+      ],
+      [
+       11,
+       13
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       31
+      ],
+      [
+       22,
+       32
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 140,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 80.0,
+   "reported": 6,
+   "sim_time": 80.0,
+   "wall_time": 428.2,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.055,
+   "err_max": 0.194,
+   "llm_calls": 31,
+   "llm_fallbacks": 31,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       2
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       14,
+       22
+      ],
+      [
+       15,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       29,
+       22
+      ],
+      [
+       30,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 140,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 59.0,
+   "reported": 6,
+   "sim_time": 59.0,
+   "wall_time": 305.7,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.191,
+   "err_max": 0.581,
+   "llm_calls": 21,
+   "llm_fallbacks": 21,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       11,
+       1
+      ],
+      [
+       11,
+       2
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       14,
+       22
+      ],
+      [
+       15,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       29,
+       22
+      ],
+      [
+       30,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 141,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 82.0,
+   "reported": 6,
+   "sim_time": 82.0,
+   "wall_time": 434.7,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.06,
+   "err_max": 0.175,
+   "llm_calls": 33,
+   "llm_fallbacks": 33,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       30
+      ],
+      [
+       33,
+       31
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       38,
+       22
+      ],
+      [
+       39,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       30,
+       11
+      ],
+      [
+       31,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 141,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 105.0,
+   "reported": 6,
+   "sim_time": 105.0,
+   "wall_time": 485.8,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.05,
+   "err_max": 0.174,
+   "llm_calls": 35,
+   "llm_fallbacks": 35,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       33,
+       30
+      ],
+      [
+       33,
+       31
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       38,
+       22
+      ],
+      [
+       39,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       30,
+       11
+      ],
+      [
+       31,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 142,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 93.0,
+   "reported": 6,
+   "sim_time": 93.0,
+   "wall_time": 422.8,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.077,
+   "err_max": 0.26,
+   "llm_calls": 29,
+   "llm_fallbacks": 29,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       11,
+       15
+      ],
+      [
+       11,
+       16
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       4,
+       22
+      ],
+      [
+       5,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       27,
+       11
+      ],
+      [
+       28,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 142,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 92.0,
+   "reported": 6,
+   "sim_time": 92.0,
+   "wall_time": 365.8,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.12,
+   "err_max": 0.443,
+   "llm_calls": 24,
+   "llm_fallbacks": 24,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       11,
+       15
+      ],
+      [
+       11,
+       16
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       4,
+       22
+      ],
+      [
+       5,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       27,
+       11
+      ],
+      [
+       28,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 143,
+   "arm": "llm",
+   "scen": "changed",
+   "time": null,
+   "reported": 5,
+   "sim_time": 600.0,
+   "wall_time": 795.2,
+   "rt": 0.8,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.073,
+   "err_max": 0.192,
+   "llm_calls": 55,
+   "llm_fallbacks": 55,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       12,
+       11
+      ],
+      [
+       13,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       2
+      ],
+      [
+       33,
+       3
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       3,
+       22
+      ],
+      [
+       4,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 143,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": null,
+   "reported": 5,
+   "sim_time": 600.0,
+   "wall_time": 686.7,
+   "rt": 0.9,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.064,
+   "err_max": 0.173,
+   "llm_calls": 43,
+   "llm_fallbacks": 43,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       12,
+       11
+      ],
+      [
+       13,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       2
+      ],
+      [
+       33,
+       3
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       3,
+       22
+      ],
+      [
+       4,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 144,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 77.0,
+   "reported": 6,
+   "sim_time": 77.0,
+   "wall_time": 482.1,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.142,
+   "err_max": 0.329,
+   "llm_calls": 32,
+   "llm_fallbacks": 32,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       11,
+       26
+      ],
+      [
+       11,
+       27
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       15
+      ],
+      [
+       22,
+       16
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       14
+      ],
+      [
+       33,
+       15
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 144,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 108.0,
+   "reported": 6,
+   "sim_time": 108.0,
+   "wall_time": 477.4,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.162,
+   "err_max": 0.631,
+   "llm_calls": 31,
+   "llm_fallbacks": 31,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       11,
+       26
+      ],
+      [
+       11,
+       27
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       15
+      ],
+      [
+       22,
+       16
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       14
+      ],
+      [
+       33,
+       15
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 145,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 90.0,
+   "reported": 6,
+   "sim_time": 90.0,
+   "wall_time": 485.0,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.08,
+   "err_max": 0.117,
+   "llm_calls": 36,
+   "llm_fallbacks": 36,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       10
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       3,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       1
+      ],
+      [
+       22,
+       2
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 145,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 106.0,
+   "reported": 6,
+   "sim_time": 106.0,
+   "wall_time": 543.4,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.109,
+   "err_max": 0.361,
+   "llm_calls": 36,
+   "llm_fallbacks": 36,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       11,
+       9
+      ],
+      [
+       11,
+       10
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       3,
+       11
+      ],
+      [
+       4,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       1
+      ],
+      [
+       22,
+       2
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 146,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 77.0,
+   "reported": 6,
+   "sim_time": 77.0,
+   "wall_time": 366.2,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.039,
+   "err_max": 0.082,
+   "llm_calls": 27,
+   "llm_fallbacks": 27,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       22,
+       18
+      ],
+      [
+       22,
+       19
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       18
+      ],
+      [
+       33,
+       19
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       15
+      ],
+      [
+       11,
+       16
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 146,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 77.0,
+   "reported": 6,
+   "sim_time": 77.0,
+   "wall_time": 307.1,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.066,
+   "err_max": 0.123,
+   "llm_calls": 23,
+   "llm_fallbacks": 23,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       22,
+       18
+      ],
+      [
+       22,
+       19
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       33,
+       18
+      ],
+      [
+       33,
+       19
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       15
+      ],
+      [
+       11,
+       16
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 147,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 79.0,
+   "reported": 6,
+   "sim_time": 79.0,
+   "wall_time": 370.0,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.121,
+   "err_max": 0.244,
+   "llm_calls": 26,
+   "llm_fallbacks": 26,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       22,
+       4
+      ],
+      [
+       22,
+       5
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       23
+      ],
+      [
+       22,
+       24
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       36,
+       11
+      ],
+      [
+       37,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 147,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 92.0,
+   "reported": 6,
+   "sim_time": 92.0,
+   "wall_time": 404.1,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.082,
+   "err_max": 0.17,
+   "llm_calls": 27,
+   "llm_fallbacks": 27,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       22,
+       4
+      ],
+      [
+       22,
+       5
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       22,
+       23
+      ],
+      [
+       22,
+       24
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       36,
+       11
+      ],
+      [
+       37,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 148,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 78.0,
+   "reported": 6,
+   "sim_time": 78.0,
+   "wall_time": 366.8,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.104,
+   "err_max": 0.198,
+   "llm_calls": 29,
+   "llm_fallbacks": 29,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       42,
+       11
+      ],
+      [
+       43,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       30
+      ],
+      [
+       11,
+       31
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       18,
+       22
+      ],
+      [
+       19,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 148,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 88.0,
+   "reported": 6,
+   "sim_time": 88.0,
+   "wall_time": 405.6,
+   "rt": 0.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.088,
+   "err_max": 0.174,
+   "llm_calls": 29,
+   "llm_fallbacks": 29,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       42,
+       11
+      ],
+      [
+       43,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       11,
+       30
+      ],
+      [
+       11,
+       31
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       18,
+       22
+      ],
+      [
+       19,
+       22
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 149,
+   "arm": "llm",
+   "scen": "changed",
+   "time": 82.0,
+   "reported": 6,
+   "sim_time": 82.0,
+   "wall_time": 296.4,
+   "rt": 0.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.056,
+   "err_max": 0.145,
+   "llm_calls": 31,
+   "llm_fallbacks": 31,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       12,
+       11
+      ],
+      [
+       13,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       8,
+       22
+      ],
+      [
+       9,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       37,
+       11
+      ],
+      [
+       38,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": []
+  },
+  {
+   "seed": 149,
+   "arm": "llm",
+   "scen": "changed+lost",
+   "time": 96.0,
+   "reported": 6,
+   "sim_time": 96.0,
+   "wall_time": 245.4,
+   "rt": 0.4,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.091,
+   "err_max": 0.272,
+   "llm_calls": 30,
+   "llm_fallbacks": 30,
+   "changes": [
+    [
+     "opened",
+     [
+      [
+       12,
+       11
+      ],
+      [
+       13,
+       11
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       8,
+       22
+      ],
+      [
+       9,
+       22
+      ]
+     ]
+    ],
+    [
+     "closed",
+     [
+      [
+       37,
+       11
+      ],
+      [
+       38,
+       11
+      ]
+     ]
+    ]
+   ],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drone search replay</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0; background:#181a1e; color:#f1f3f6; font:14px system-ui,sans-serif; font-variant-numeric:tabular-nums}
+main {max-width:1920px; margin:auto; padding:clamp(12px,2vw,36px)}
+header,footer,.controls,.hud,.legend,.key {display:flex; align-items:center; gap:16px; flex-wrap:wrap}
+header,footer {justify-content:space-between}
+h1 {font-size:24px; letter-spacing:-.6px; margin:0}
+#caption {color:#b9c0cc; max-width:900px; margin:8px 0 0; line-height:1.45}
+#caption a {color:#94dafa}
+h2 {font-size:17px; font-weight:600; margin:0 0 8px}
+.legend,footer,.hud {color:#b9c0cc; font-size:13px}
+.key {gap:7px}
+i {width:10px; height:10px; background:var(--color); display:inline-block}
+#views {display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:14px; margin:22px 0 14px}
+section,.controls {background:#22252b; border:1px solid #383c44; border-radius:4px}
+.summary {padding:16px; border-bottom:1px solid #383c44}
+.hud {gap:12px; min-height:19px}
+.hud time {min-width:52px}
+strong {color:#78e2ac; font-weight:500}
+canvas {width:100%; height:clamp(320px,min(45vw,68vh),850px); display:block; touch-action:none; cursor:grab}
+canvas:active {cursor:grabbing}
+.controls {padding:14px; gap:12px}
+button,select {font:inherit; font-weight:600; border:1px solid #515762; border-radius:3px; padding:8px; color:inherit; background:#30343b; cursor:pointer}
+button {background:#94dafa; color:#102533; width:86px; border-color:transparent}
+button:hover {background:#bbeaff}
+input {flex:1; min-width:80px; accent-color:#94dafa; cursor:pointer}
+footer {margin-top:16px}
+@media(max-width:799px) {
+ #views {grid-auto-flow:row}
+ canvas {height:78vw}
+ .controls {position:sticky; bottom:0}
+ input {order:1; flex-basis:100%}
+ output {margin-left:auto}
+}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}
+</script>
+</head>
+<body>
+<main>
+<header>
+<div><h1 id="title">Drone search replay</h1><p id="caption"></p></div>
+<div class="legend">
+<span class="key"><i style="--color:#ff982e;border-radius:50%"></i>Person</span>
+<span class="key"><i style="--color:#f25457"></i>Closed door</span>
+<span class="key"><i style="--color:#39d789"></i>Unexpected opening</span>
+</div>
+</header>
+<div id="views"></div>
+<div class="controls">
+<button id="play">Play</button>
+<select id="speed" aria-label="Playback speed">
+<option value="1">1×</option><option value="2">2×</option>
+<option value="4" selected>4×</option><option value="8">8×</option>
+</select>
+<input id="seek" type="range" min="0" step="0.01" value="0" aria-label="Replay time">
+<output id="clock"></output>
+</div>
+<footer><div class="legend" id="fleet"></div><span>Linked cameras · Drag to orbit · Scroll to zoom · Right-drag to pan</span></footer>
+<p id="loading">Loading 3D viewer… Internet access is required for Three.js.</p>
+</main>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'https://unpkg.com/three@0.160.0/examples/jsm/controls/OrbitControls.js';
+const DATA = /*DATA*/null;
+const {building, runs} = DATA;
+const {walls, plan_walls: plan, cell, wall_height: height, targets, radio} = building;
+const width = walls[0].length * cell, depth = walls.length * cell;
+const colors = ['#15caff','#ed65dd','#ffdf42','#8075ff'];
+const lostColor = '#454952';
+const $ = id => document.getElementById(id);
+if (DATA.title) { document.title = DATA.title; $('title').textContent = DATA.title; }
+$('caption').textContent = DATA.caption || '';
+if (DATA.nav) { const a = document.createElement('a'); a.href = DATA.nav.href; a.textContent = ' ' + DATA.nav.text; $('caption').append(a); }
+const duration = Math.max(...runs.map(r => Math.max(r.t.at(-1), r.complete_s ?? 0)));
+$('seek').max = duration;
+$('fleet').innerHTML = [...colors,lostColor].map((color,i) =>
+  `<span class="key"><i style="--color:${color}"></i>${i<4 ? 'Drone '+(i+1) : 'Lost (red ring)'}</span>`
+).join('') + `<span class="key"><i style="--color:#ff9226"></i>Person, not yet reported</span><span class="key"><i style="--color:#4fd18b"></i>Person reported</span>` + (radio ? `<span class="key"><i style="--color:#ffffff"></i>Radio link (8 m)</span>` : '');
+
+function mesh(parent, geometry, material, x=0, y=0, z=0) {
+  const obj = new THREE.Mesh(geometry, material);
+  obj.position.set(x,y,z);
+  parent.add(obj);
+  return obj;
+}
+const solid = color => new THREE.MeshBasicMaterial({color});
+const matte = color => new THREE.MeshLambertMaterial({color});
+const room = new THREE.Group();
+mesh(room,new THREE.PlaneGeometry(width,depth),solid('#555c66'),width/2,depth/2);
+const materials = [null,matte('#d1d6dc'),matte('#ff5559'),solid('#39d789')];
+// Group consecutive cells of the same kind, keeping door boundaries intact.
+walls.forEach((row,y) => {
+  const kind = x => row[x] ? (plan[y][x] ? 1 : 2) : (plan[y][x] ? 3 : 0);
+  for (let x=0; x<row.length;) {
+    const type = kind(x);
+    let end = x+1;
+    while (end<row.length && kind(end)===type) end++;
+    if (type) {
+      const h = type===3 ? .015 : height;
+      mesh(room,new THREE.BoxGeometry((end-x)*cell,cell,h),materials[type],
+           (x+end)*cell/2,(y+.5)*cell,h/2);
+    }
+    x=end;
+  }
+});
+function cylinder(radius,h) {
+  return new THREE.CylinderGeometry(radius,radius,h,24).rotateX(Math.PI/2);
+}
+// People are added per panel so each can change colour when that panel's team reports it.
+const foundColor = '#4fd18b', waitColor = '#ff9226';
+const sector = new THREE.CircleGeometry(6,48,-Math.PI/4,Math.PI/2);
+function makeDrone(scene,run,i) {
+  const body = new THREE.Group();
+  scene.add(body);
+  const paint = solid(colors[i]);
+  for (const angle of [-Math.PI/4,Math.PI/4]) {
+    mesh(body,new THREE.BoxGeometry(.53,.055,.055),paint).rotation.z=angle;
+  }
+  for (const x of [-.18,.18]) for (const y of [-.18,.18]) {
+    mesh(body,cylinder(.087,.035),paint,x,y,.035);
+  }
+  const wedge = mesh(body,sector,new THREE.MeshBasicMaterial({
+    color:colors[i],side:THREE.DoubleSide,transparent:true,opacity:.21,depthWrite:false
+  }));
+  const loss = run.t.findIndex((t,k) => t>5 && run.pos[k][i][2]<.2);
+  // A red ring on the floor marks a lost drone, so it stays visible under a teammate flying above it.
+  const ring = mesh(scene,new THREE.RingGeometry(.42,.56,40),new THREE.MeshBasicMaterial({color:'#ff4d4d',side:THREE.DoubleSide}));
+  ring.visible=false;
+  // Allocate once. The first vertex follows the interpolated vehicle.
+  const path = new THREE.BufferGeometry();
+  const attribute = size => new THREE.BufferAttribute(new Float32Array((run.t.length+1)*size),size);
+  const points = attribute(3), tint = attribute(4);
+  path.setAttribute('position',points);
+  path.setAttribute('color',tint);
+  const line = new THREE.Line(path,new THREE.LineBasicMaterial({
+    vertexColors:true,transparent:true,depthWrite:false
+  }));
+  line.frustumCulled=false;
+  scene.add(line);
+  const color = new THREE.Color(colors[i]);
+  const next = new THREE.Vector3();
+  return (time,k,j,f) => {
+    const lost = loss>=0 && k>=loss;
+    paint.color.set(lost ? lostColor : colors[i]);
+    wedge.visible=!lost;
+    ring.visible=lost;
+    if (lost) ring.position.set(run.pos[loss][i][0],run.pos[loss][i][1],.03);
+    body.position.fromArray(run.pos[k][i]).lerp(next.fromArray(run.pos[j][i]),f);
+    const yaw = run.yaw[k][i], delta = run.yaw[j][i]-yaw;
+    body.rotation.z=yaw+f*Math.atan2(Math.sin(delta),Math.cos(delta));
+    let n=0;
+    function vertex(x,y,z,alpha) {
+      points.setXYZ(n,x,y,z+.02);
+      tint.setXYZW(n++,color.r,color.g,color.b,alpha);
+    }
+    vertex(body.position.x,body.position.y,body.position.z,1);
+    for (let p=k; p>=0 && time-run.t[p]<=20; p--) {
+      vertex(...run.pos[p][i],1-Math.max(0,time-run.t[p])/20);
+    }
+    path.setDrawRange(0,n);
+    points.needsUpdate=tint.needsUpdate=true;
+  };
+}
+
+// All canvases share the same orthographic camera and orbit focus.
+const focus = new THREE.Vector3(width/2,depth/2,height/2);
+const camera = new THREE.OrthographicCamera(-1,1,1,-1,.01,200);
+camera.up.set(0,0,1);
+camera.position.copy(focus).add(new THREE.Vector3(3,-12,35));
+camera.lookAt(focus);
+let dirty=true;
+function makeView(run) {
+  const panel=document.createElement('section');
+  const title=({sweep:'Preprogrammed plan from the floor plan',greedy:'Adaptive team, own camera map',llm:'Language-model planner, own camera map',
+    sweep_sched:'Preprogrammed plan, backup takes over when the lost drone should have finished',
+    sweep_expect:'Preprogrammed plan, backup takes over when the plan says the lost drone should be in range'})[run.arm] || run.arm;
+  panel.innerHTML=`<div class="summary"><h2>${title}</h2>
+    <div class="hud"><time></time><span></span><strong></strong></div></div>`;
+  $('views').append(panel);
+  const [timer,count,done]=panel.querySelector('.hud').children;
+  const renderer=new THREE.WebGLRenderer({antialias:true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  renderer.setClearColor('#292d34');
+  const canvas=renderer.domElement;
+  canvas.setAttribute('aria-label',title);
+  panel.append(canvas);
+  const orbit=new OrbitControls(camera,canvas);
+  orbit.target=focus;
+  orbit.maxPolarAngle=Math.PI*.48;
+  orbit.minZoom=.5;
+  orbit.maxZoom=12;
+  orbit.update();
+  orbit.addEventListener('change',()=>dirty=true);
+  const scene=new THREE.Scene();
+  const sun=new THREE.DirectionalLight(0xffffff,2.1);
+  sun.position.set(-3,-5,9);
+  scene.add(room.clone(),sun,new THREE.AmbientLight(0xffffff,1.5));
+  const drones=colors.map((_,i)=>makeDrone(scene,run,i));
+  const people=targets.map(([x,y])=>mesh(scene,cylinder(.22,.32),matte(waitColor),x,y,.16));
+  // Radio links: a white line between two flying drones within radio range (range disk, as in the simulation).
+  const linkGeo=new THREE.BufferGeometry(); linkGeo.setAttribute('position',new THREE.BufferAttribute(new Float32Array(6*2*3),3));
+  const links=new THREE.LineSegments(linkGeo,new THREE.LineBasicMaterial({color:'#ffffff',transparent:true,opacity:.55}));
+  links.frustumCulled=false; if (radio) scene.add(links);
+  let w=0,h=0;
+  new ResizeObserver(()=>dirty=true).observe(canvas);
+  return time => {
+    if (w!==canvas.clientWidth || h!==canvas.clientHeight) {
+      w=canvas.clientWidth;
+      h=canvas.clientHeight;
+      renderer.setSize(w,h,false);
+    }
+    const aspect=w/h;
+    const half=.55*Math.max(depth+3,(width+2)/aspect);
+    camera.left=-half*aspect;
+    camera.right=half*aspect;
+    camera.top=half;
+    camera.bottom=-half;
+    camera.updateProjectionMatrix();
+    const t=run.t;
+    let k=0;
+    while (k+1<t.length && t[k+1]<=time) k++;
+    const j=Math.min(k+1,t.length-1);
+    const f=k===j ? 0 : Math.max(0,(time-t[k])/(t[j]-t[k]));
+    drones.forEach(update=>update(time,k,j,f));
+    const done_=run.complete_s!=null && time>=run.complete_s;
+    if (radio) {
+      const P=run.pos[k], arr=linkGeo.attributes.position; let m=0;
+      for (let a=0;a<4;a++) for (let b=a+1;b<4;b++) {
+        if (P[a][2]<.2 || P[b][2]<.2) continue;
+        if (Math.hypot(P[a][0]-P[b][0],P[a][1]-P[b][1],P[a][2]-P[b][2])<=radio) { arr.setXYZ(m++,...P[a]); arr.setXYZ(m++,...P[b]); }
+      }
+      linkGeo.setDrawRange(0,m); arr.needsUpdate=true;
+    }
+    people.forEach((p,n)=>p.material.color.set((done_ || (run.found && (run.found[k]>>n)&1)) ? foundColor : waitColor));
+    // Completion can occur just beyond the last telemetry sample.
+    const complete=run.complete_s!=null && time>=run.complete_s;
+    timer.textContent=time.toFixed(1)+' s';
+    count.textContent=`reported ${complete ? targets.length : run.reported[k]}/${targets.length}`;
+    done.textContent=complete ? `all found at ${run.complete_s} s` : '';
+    renderer.render(scene,camera);
+  };
+}
+const views=runs.map(makeView);
+let time=0, playing=false, previous=performance.now();
+function setPlaying(value) {
+  playing=value;
+  previous=performance.now();
+  $('play').textContent=playing ? 'Pause' : 'Play';
+}
+$('play').onclick=()=>{
+  if (time>=duration) time=0;
+  setPlaying(!playing);
+};
+$('seek').oninput=event=>{
+  time=event.target.valueAsNumber;
+  previous=performance.now();
+  dirty=true;
+};
+function frame(now) {
+  if (playing) {
+    time=Math.min(duration,time+Math.max(0,now-previous)*Number($('speed').value)/1000);
+    if (time>=duration) setPlaying(false);
+    dirty=true;
+  }
+  previous=now;
+  if (dirty) {
+    $('seek').value=time;
+    $('clock').textContent=`${time.toFixed(1)} / ${duration} s`;
+    views.forEach(draw=>draw(time));
+    dirty=false;
+  }
+  requestAnimationFrame(frame);
+}
+$('loading').remove();
+frame(previous);
+</script>
+</body>
+</html>

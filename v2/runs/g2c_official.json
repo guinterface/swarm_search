@@ -1,0 +1,2652 @@
+{
+ "seeds": [
+  150,
+  200
+ ],
+ "summary": {
+  "sweep_expect/lost+radio": {
+   "n": 50,
+   "median": 160.5,
+   "complete": 50,
+   "contacts": 0,
+   "err_mean": 0.054,
+   "err_max": 0.33,
+   "found_by_180s": 31
+  }
+ },
+ "rows": [
+  {
+   "seed": 150,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 153.0,
+   "reported": 6,
+   "sim_time": 153.0,
+   "wall_time": 24.5,
+   "rt": 6.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.064,
+   "err_max": 0.216,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     61.5,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     92.0,
+     "drone 3 takes over 20 waypoints of drone 2"
+    ],
+    [
+     95.0,
+     "drone 2 back in range of drone 3, duplicate work dropped"
+    ],
+    [
+     153.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 151,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 165.0,
+   "reported": 6,
+   "sim_time": 165.0,
+   "wall_time": 26.7,
+   "rt": 6.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.034,
+   "err_max": 0.068,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     66.5,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     95.0,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     100.0,
+     "drone 2 takes over 4 waypoints of drone 0"
+    ],
+    [
+     105.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     120.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     121.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     121.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     165.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 152,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 203.0,
+   "reported": 6,
+   "sim_time": 203.0,
+   "wall_time": 31.8,
+   "rt": 6.4,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.05,
+   "err_max": 0.073,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     58.5,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     74.5,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     77.5,
+     "drone 2 takes over 4 waypoints of drone 0"
+    ],
+    [
+     82.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     142.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     143.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     144.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     145.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     146.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     147.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     148.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     149.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     150.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     151.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     152.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     153.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     154.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     155.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     156.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     157.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     158.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     159.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     160.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     161.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     162.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     163.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     164.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     165.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     166.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 153,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 99.0,
+   "reported": 6,
+   "sim_time": 99.0,
+   "wall_time": 16.1,
+   "rt": 6.1,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.065,
+   "err_max": 0.19,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     67.0,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     69.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 154,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 217.0,
+   "reported": 6,
+   "sim_time": 217.0,
+   "wall_time": 35.1,
+   "rt": 6.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.07,
+   "err_max": 0.228,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     57.5,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     89.0,
+     "drone 3 takes over 19 waypoints of drone 2"
+    ],
+    [
+     104.0,
+     "drone 2 back in range of drone 3, duplicate work dropped"
+    ],
+    [
+     164.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     165.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     166.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     167.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     168.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     169.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     170.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     171.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     172.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     173.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     174.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     175.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     176.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     177.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     178.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     179.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     180.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     181.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     182.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     183.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     184.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     185.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     186.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     187.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     188.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     189.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 155,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 23.0,
+   "reported": 6,
+   "sim_time": 23.0,
+   "wall_time": 3.5,
+   "rt": 6.5,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.078,
+   "err_max": 0.234,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": []
+  },
+  {
+   "seed": 156,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 177.0,
+   "reported": 6,
+   "sim_time": 177.0,
+   "wall_time": 28.5,
+   "rt": 6.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.072,
+   "err_max": 0.14,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     53.0,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     83.0,
+     "drone 3 takes over 18 waypoints of drone 2"
+    ],
+    [
+     98.0,
+     "drone 2 back in range of drone 3, duplicate work dropped"
+    ],
+    [
+     177.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 157,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 180.0,
+   "reported": 6,
+   "sim_time": 180.0,
+   "wall_time": 29.2,
+   "rt": 6.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.064,
+   "err_max": 0.13,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     64.5,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     65.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 158,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 220.0,
+   "reported": 6,
+   "sim_time": 220.0,
+   "wall_time": 34.1,
+   "rt": 6.5,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.039,
+   "err_max": 0.061,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     92.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     220.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     220.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 159,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 196.0,
+   "reported": 6,
+   "sim_time": 196.0,
+   "wall_time": 30.6,
+   "rt": 6.4,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.064,
+   "err_max": 0.104,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     95.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     151.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     152.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     153.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     154.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     155.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     156.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     157.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     158.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     159.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     160.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     161.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     162.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     163.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     164.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     165.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     166.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     167.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     168.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     169.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     170.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     171.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     172.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     173.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     174.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     175.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     176.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     177.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     178.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 160,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 229.0,
+   "reported": 6,
+   "sim_time": 229.0,
+   "wall_time": 34.8,
+   "rt": 6.6,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.068,
+   "err_max": 0.139,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     72.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     229.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 161,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 153.0,
+   "reported": 6,
+   "sim_time": 153.0,
+   "wall_time": 24.5,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.043,
+   "err_max": 0.061,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     65.5,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     74.0,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     81.5,
+     "drone 2 takes over 4 waypoints of drone 0"
+    ],
+    [
+     86.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     92.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 162,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 150.0,
+   "reported": 6,
+   "sim_time": 150.0,
+   "wall_time": 24.1,
+   "rt": 6.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.034,
+   "err_max": 0.055,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     61.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     67.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 163,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 138.0,
+   "reported": 6,
+   "sim_time": 138.0,
+   "wall_time": 22.2,
+   "rt": 6.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.027,
+   "err_max": 0.04,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     59.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     84.0,
+     "drone 3 takes over 13 waypoints of drone 0"
+    ],
+    [
+     91.0,
+     "drone 0 back in range of drone 3, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 164,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 87.0,
+   "reported": 6,
+   "sim_time": 87.0,
+   "wall_time": 13.7,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.082,
+   "err_max": 0.233,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     46.5,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     62.5,
+     "drone 0 takes over 20 waypoints of drone 2"
+    ],
+    [
+     86.0,
+     "drone 2 back in range of drone 0, duplicate work dropped"
+    ],
+    [
+     87.0,
+     "drone 2 back in range of drone 0, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 165,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 225.0,
+   "reported": 6,
+   "sim_time": 225.0,
+   "wall_time": 34.5,
+   "rt": 6.5,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.028,
+   "err_max": 0.045,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     49.5,
+     "drone 2 takes over 8 waypoints of drone 0"
+    ],
+    [
+     51.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     52.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     53.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     54.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     55.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     56.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     57.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     63.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     113.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     114.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     115.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     116.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     117.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     118.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     119.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     120.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     121.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     122.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     123.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     124.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     125.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     126.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     127.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     128.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     129.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     130.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     131.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     132.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 166,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 214.0,
+   "reported": 6,
+   "sim_time": 214.0,
+   "wall_time": 33.5,
+   "rt": 6.4,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.065,
+   "err_max": 0.101,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     49.5,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     50.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     173.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     174.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     175.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     176.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     177.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     178.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     179.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     180.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     181.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     182.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     183.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     184.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     185.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     186.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     187.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     188.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     189.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     190.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     191.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     192.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     193.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     194.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     195.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     196.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     197.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     198.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     199.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 167,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 93.0,
+   "reported": 6,
+   "sim_time": 93.0,
+   "wall_time": 14.4,
+   "rt": 6.5,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.086,
+   "err_max": 0.186,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     62.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 168,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 331.0,
+   "reported": 6,
+   "sim_time": 331.0,
+   "wall_time": 50.5,
+   "rt": 6.6,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.066,
+   "err_max": 0.097,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     64.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     331.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 169,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 155.0,
+   "reported": 6,
+   "sim_time": 155.0,
+   "wall_time": 24.8,
+   "rt": 6.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.043,
+   "err_max": 0.103,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     62.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     63.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 170,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 227.0,
+   "reported": 6,
+   "sim_time": 227.0,
+   "wall_time": 34.5,
+   "rt": 6.6,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.027,
+   "err_max": 0.083,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     56.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     227.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     227.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 171,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 157.0,
+   "reported": 6,
+   "sim_time": 157.0,
+   "wall_time": 24.9,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.039,
+   "err_max": 0.072,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     55.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     58.5,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 172,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 129.0,
+   "reported": 6,
+   "sim_time": 129.0,
+   "wall_time": 20.4,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.045,
+   "err_max": 0.089,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     60.0,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     129.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 173,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 269.0,
+   "reported": 6,
+   "sim_time": 269.0,
+   "wall_time": 40.2,
+   "rt": 6.7,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.045,
+   "err_max": 0.08,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     86.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     269.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 174,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 80.0,
+   "reported": 6,
+   "sim_time": 80.0,
+   "wall_time": 12.6,
+   "rt": 6.4,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.047,
+   "err_max": 0.119,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     47.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     49.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     58.0,
+     "drone 0 takes over 20 waypoints of drone 3"
+    ],
+    [
+     61.0,
+     "drone 3 back in range of drone 0, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 175,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 114.0,
+   "reported": 6,
+   "sim_time": 114.0,
+   "wall_time": 17.8,
+   "rt": 6.4,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.091,
+   "err_max": 0.162,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     55.0,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ],
+    [
+     114.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 176,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 102.0,
+   "reported": 6,
+   "sim_time": 102.0,
+   "wall_time": 16.3,
+   "rt": 6.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.024,
+   "err_max": 0.075,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     63.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 177,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 163.0,
+   "reported": 6,
+   "sim_time": 163.0,
+   "wall_time": 25.7,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.052,
+   "err_max": 0.066,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     63.5,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 178,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 158.0,
+   "reported": 6,
+   "sim_time": 158.0,
+   "wall_time": 24.9,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.048,
+   "err_max": 0.101,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     33.5,
+     "drone 2 takes over 8 waypoints of drone 0"
+    ],
+    [
+     35.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     63.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     69.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 179,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 274.0,
+   "reported": 6,
+   "sim_time": 274.0,
+   "wall_time": 41.8,
+   "rt": 6.6,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.024,
+   "err_max": 0.052,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     76.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     127.0,
+     "drone 2 takes over 19 waypoints of drone 3"
+    ],
+    [
+     129.0,
+     "drone 3 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     176.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     177.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     178.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     179.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     180.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     181.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     182.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     183.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     184.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     185.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     186.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     187.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     188.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     189.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     190.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     191.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     192.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     193.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     194.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     195.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     196.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     197.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     198.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     199.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     200.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     201.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 180,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 226.0,
+   "reported": 6,
+   "sim_time": 226.0,
+   "wall_time": 34.5,
+   "rt": 6.5,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.035,
+   "err_max": 0.05,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     62.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     104.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     104.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     105.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     105.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     106.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     106.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     107.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     107.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     108.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     108.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     109.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     109.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     110.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     110.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     111.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     111.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     112.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     112.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     113.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     113.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     114.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     114.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     115.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     115.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     116.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     116.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     117.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     117.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 181,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 132.0,
+   "reported": 6,
+   "sim_time": 132.0,
+   "wall_time": 20.3,
+   "rt": 6.5,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.05,
+   "err_max": 0.091,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     61.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     70.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     120.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 182,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 202.0,
+   "reported": 6,
+   "sim_time": 202.0,
+   "wall_time": 29.3,
+   "rt": 6.9,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.068,
+   "err_max": 0.176,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     50.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     202.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 183,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 117.0,
+   "reported": 6,
+   "sim_time": 117.0,
+   "wall_time": 18.6,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.073,
+   "err_max": 0.113,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     53.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     65.5,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 184,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 153.0,
+   "reported": 6,
+   "sim_time": 153.0,
+   "wall_time": 24.7,
+   "rt": 6.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.04,
+   "err_max": 0.079,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     61.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     70.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     96.0,
+     "drone 2 takes over 4 waypoints of drone 0"
+    ],
+    [
+     104.5,
+     "drone 3 takes over 7 waypoints of drone 2"
+    ],
+    [
+     111.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     111.0,
+     "drone 2 back in range of drone 3, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 185,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 133.0,
+   "reported": 6,
+   "sim_time": 133.0,
+   "wall_time": 21.1,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.077,
+   "err_max": 0.174,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     72.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 186,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 221.0,
+   "reported": 6,
+   "sim_time": 221.0,
+   "wall_time": 33.7,
+   "rt": 6.6,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.048,
+   "err_max": 0.083,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     56.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     221.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 187,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 268.0,
+   "reported": 6,
+   "sim_time": 268.0,
+   "wall_time": 40.7,
+   "rt": 6.6,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.042,
+   "err_max": 0.09,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     64.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     131.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     131.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     132.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     132.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     133.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     133.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     134.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     134.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     135.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     135.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     136.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     136.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     137.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     137.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     138.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     138.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     139.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     139.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     140.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     140.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     141.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     141.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     142.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     142.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     143.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     143.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     144.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     144.0,
+     "drone 2 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 188,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 119.0,
+   "reported": 6,
+   "sim_time": 119.0,
+   "wall_time": 18.9,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.033,
+   "err_max": 0.061,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     58.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     106.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     110.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 189,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 45.0,
+   "reported": 6,
+   "sim_time": 45.0,
+   "wall_time": 7.0,
+   "rt": 6.5,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.118,
+   "err_max": 0.33,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ]
+   ]
+  },
+  {
+   "seed": 190,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 163.0,
+   "reported": 6,
+   "sim_time": 163.0,
+   "wall_time": 25.7,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.048,
+   "err_max": 0.1,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     61.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 191,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 222.0,
+   "reported": 6,
+   "sim_time": 222.0,
+   "wall_time": 34.6,
+   "rt": 6.4,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.036,
+   "err_max": 0.061,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     59.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     63.5,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     202.0,
+     "drone 3 takes over 2 waypoints of drone 0"
+    ],
+    [
+     222.0,
+     "drone 0 back in range of drone 3, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 192,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 221.0,
+   "reported": 6,
+   "sim_time": 221.0,
+   "wall_time": 33.7,
+   "rt": 6.6,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.058,
+   "err_max": 0.107,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     57.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     221.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 193,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 176.0,
+   "reported": 6,
+   "sim_time": 176.0,
+   "wall_time": 27.7,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.055,
+   "err_max": 0.092,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     54.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     59.5,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 194,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 116.0,
+   "reported": 6,
+   "sim_time": 116.0,
+   "wall_time": 18.4,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.068,
+   "err_max": 0.218,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     62.5,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 195,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 239.0,
+   "reported": 6,
+   "sim_time": 239.0,
+   "wall_time": 36.1,
+   "rt": 6.6,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.042,
+   "err_max": 0.075,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     55.0,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     103.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     104.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     105.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     106.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     107.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     108.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     109.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     110.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     111.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     112.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     113.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     114.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     115.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     116.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     117.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     118.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     119.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     120.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     121.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     122.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     123.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     124.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     125.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     126.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     127.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     128.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     129.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     130.0,
+     "drone 0 back in range of drone None, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 196,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 196.0,
+   "reported": 6,
+   "sim_time": 196.0,
+   "wall_time": 30.6,
+   "rt": 6.4,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.043,
+   "err_max": 0.08,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     47.5,
+     "drone 2 takes over 8 waypoints of drone 0"
+    ],
+    [
+     50.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     51.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     52.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     53.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     54.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     65.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ],
+    [
+     71.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     84.5,
+     "drone 3 takes over 16 waypoints of drone 0"
+    ],
+    [
+     94.0,
+     "drone 0 back in range of drone 3, duplicate work dropped"
+    ],
+    [
+     183.0,
+     "drone 3 back in range of drone None, duplicate work dropped"
+    ],
+    [
+     196.0,
+     "drone 0 back in range of drone 2, duplicate work dropped"
+    ]
+   ]
+  },
+  {
+   "seed": 197,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 139.0,
+   "reported": 6,
+   "sim_time": 139.0,
+   "wall_time": 22.2,
+   "rt": 6.2,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.062,
+   "err_max": 0.176,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     73.5,
+     "drone 2 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 198,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 66.0,
+   "reported": 6,
+   "sim_time": 66.0,
+   "wall_time": 10.4,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.057,
+   "err_max": 0.152,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     64.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ]
+   ]
+  },
+  {
+   "seed": 199,
+   "arm": "sweep_expect",
+   "scen": "lost+radio",
+   "time": 133.0,
+   "reported": 6,
+   "sim_time": 133.0,
+   "wall_time": 21.0,
+   "rt": 6.3,
+   "wall_contacts": 0,
+   "wall_touch_s": 0.0,
+   "err_mean": 0.046,
+   "err_max": 0.155,
+   "llm_calls": 0,
+   "llm_fallbacks": 0,
+   "changes": [],
+   "events": [
+    [
+     40.0,
+     "drone 1 lost (motors off)"
+    ],
+    [
+     71.0,
+     "drone 0 takes over 12 waypoints of drone 1"
+    ],
+    [
+     96.5,
+     "drone 3 takes over 12 waypoints of drone 1"
+    ],
+    [
+     122.0,
+     "drone 3 takes over 8 waypoints of drone 0"
+    ]
+   ]
+  }
+ ]
+}

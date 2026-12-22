@@ -1,0 +1,1845 @@
+{
+ "seeds": 100,
+ "lose": [
+  1,
+  80
+ ],
+ "summary": {
+  "sweep/normal": {
+   "n": 100,
+   "all_found": 100,
+   "median_time": 117.5,
+   "mean_time": 119.8
+  },
+  "sweep/drone_lost": {
+   "n": 100,
+   "all_found": 58,
+   "median_time": 116.0,
+   "mean_time": 115.9
+  },
+  "greedy/normal": {
+   "n": 100,
+   "all_found": 100,
+   "median_time": 104.0,
+   "mean_time": 105.6
+  },
+  "greedy/drone_lost": {
+   "n": 100,
+   "all_found": 100,
+   "median_time": 114.0,
+   "mean_time": 115.5
+  }
+ },
+ "per_seed": {
+  "0": {
+   "sweep/normal": {
+    "time": 120,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 120,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 90,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 90,
+    "found": 6
+   }
+  },
+  "1": {
+   "sweep/normal": {
+    "time": 73,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 73,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 73,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 73,
+    "found": 6
+   }
+  },
+  "2": {
+   "sweep/normal": {
+    "time": 142,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 142,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 143,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 149,
+    "found": 6
+   }
+  },
+  "3": {
+   "sweep/normal": {
+    "time": 132,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 132,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 95,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 95,
+    "found": 6
+   }
+  },
+  "4": {
+   "sweep/normal": {
+    "time": 96,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 103,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 103,
+    "found": 6
+   }
+  },
+  "5": {
+   "sweep/normal": {
+    "time": 111,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 111,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 64,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 64,
+    "found": 6
+   }
+  },
+  "6": {
+   "sweep/normal": {
+    "time": 108,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 108,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 117,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 137,
+    "found": 6
+   }
+  },
+  "7": {
+   "sweep/normal": {
+    "time": 115,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 107,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 114,
+    "found": 6
+   }
+  },
+  "8": {
+   "sweep/normal": {
+    "time": 125,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 125,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 130,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 130,
+    "found": 6
+   }
+  },
+  "9": {
+   "sweep/normal": {
+    "time": 116,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 116,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 118,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 120,
+    "found": 6
+   }
+  },
+  "10": {
+   "sweep/normal": {
+    "time": 135,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 135,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 136,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 136,
+    "found": 6
+   }
+  },
+  "11": {
+   "sweep/normal": {
+    "time": 229,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 229,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 104,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 104,
+    "found": 6
+   }
+  },
+  "12": {
+   "sweep/normal": {
+    "time": 133,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 77,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 77,
+    "found": 6
+   }
+  },
+  "13": {
+   "sweep/normal": {
+    "time": 158,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 158,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 148,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 132,
+    "found": 6
+   }
+  },
+  "14": {
+   "sweep/normal": {
+    "time": 125,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 151,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 163,
+    "found": 6
+   }
+  },
+  "15": {
+   "sweep/normal": {
+    "time": 130,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 133,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 119,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 119,
+    "found": 6
+   }
+  },
+  "16": {
+   "sweep/normal": {
+    "time": 153,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 3
+   },
+   "greedy/normal": {
+    "time": 127,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 139,
+    "found": 6
+   }
+  },
+  "17": {
+   "sweep/normal": {
+    "time": 107,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 96,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 123,
+    "found": 6
+   }
+  },
+  "18": {
+   "sweep/normal": {
+    "time": 30,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 30,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 40,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 40,
+    "found": 6
+   }
+  },
+  "19": {
+   "sweep/normal": {
+    "time": 134,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 102,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 146,
+    "found": 6
+   }
+  },
+  "20": {
+   "sweep/normal": {
+    "time": 85,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 129,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 131,
+    "found": 6
+   }
+  },
+  "21": {
+   "sweep/normal": {
+    "time": 181,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 128,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 134,
+    "found": 6
+   }
+  },
+  "22": {
+   "sweep/normal": {
+    "time": 125,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 116,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 125,
+    "found": 6
+   }
+  },
+  "23": {
+   "sweep/normal": {
+    "time": 130,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 130,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 108,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 146,
+    "found": 6
+   }
+  },
+  "24": {
+   "sweep/normal": {
+    "time": 102,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 105,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 105,
+    "found": 6
+   }
+  },
+  "25": {
+   "sweep/normal": {
+    "time": 85,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 114,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 114,
+    "found": 6
+   }
+  },
+  "26": {
+   "sweep/normal": {
+    "time": 98,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 110,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 114,
+    "found": 6
+   }
+  },
+  "27": {
+   "sweep/normal": {
+    "time": 156,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 156,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 122,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 182,
+    "found": 6
+   }
+  },
+  "28": {
+   "sweep/normal": {
+    "time": 116,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 116,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 103,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 103,
+    "found": 6
+   }
+  },
+  "29": {
+   "sweep/normal": {
+    "time": 121,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 154,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 158,
+    "found": 6
+   }
+  },
+  "30": {
+   "sweep/normal": {
+    "time": 138,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 124,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 152,
+    "found": 6
+   }
+  },
+  "31": {
+   "sweep/normal": {
+    "time": 70,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 70,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 75,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 75,
+    "found": 6
+   }
+  },
+  "32": {
+   "sweep/normal": {
+    "time": 121,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 104,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 104,
+    "found": 6
+   }
+  },
+  "33": {
+   "sweep/normal": {
+    "time": 148,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 148,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 170,
+    "found": 6
+   }
+  },
+  "34": {
+   "sweep/normal": {
+    "time": 82,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 120,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 138,
+    "found": 6
+   }
+  },
+  "35": {
+   "sweep/normal": {
+    "time": 72,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 72,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 78,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 78,
+    "found": 6
+   }
+  },
+  "36": {
+   "sweep/normal": {
+    "time": 113,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 96,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 96,
+    "found": 6
+   }
+  },
+  "37": {
+   "sweep/normal": {
+    "time": 115,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 115,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 125,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 136,
+    "found": 6
+   }
+  },
+  "38": {
+   "sweep/normal": {
+    "time": 83,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 83,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 98,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 158,
+    "found": 6
+   }
+  },
+  "39": {
+   "sweep/normal": {
+    "time": 115,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 141,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 133,
+    "found": 6
+   }
+  },
+  "40": {
+   "sweep/normal": {
+    "time": 120,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 107,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 107,
+    "found": 6
+   }
+  },
+  "41": {
+   "sweep/normal": {
+    "time": 129,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 95,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 110,
+    "found": 6
+   }
+  },
+  "42": {
+   "sweep/normal": {
+    "time": 119,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 133,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 184,
+    "found": 6
+   }
+  },
+  "43": {
+   "sweep/normal": {
+    "time": 178,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 132,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 138,
+    "found": 6
+   }
+  },
+  "44": {
+   "sweep/normal": {
+    "time": 143,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 119,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 164,
+    "found": 6
+   }
+  },
+  "45": {
+   "sweep/normal": {
+    "time": 111,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 111,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 97,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 97,
+    "found": 6
+   }
+  },
+  "46": {
+   "sweep/normal": {
+    "time": 196,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 137,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 149,
+    "found": 6
+   }
+  },
+  "47": {
+   "sweep/normal": {
+    "time": 55,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 55,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 69,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 69,
+    "found": 6
+   }
+  },
+  "48": {
+   "sweep/normal": {
+    "time": 112,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 85,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 85,
+    "found": 6
+   }
+  },
+  "49": {
+   "sweep/normal": {
+    "time": 144,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 144,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 89,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 89,
+    "found": 6
+   }
+  },
+  "50": {
+   "sweep/normal": {
+    "time": 148,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 111,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 111,
+    "found": 6
+   }
+  },
+  "51": {
+   "sweep/normal": {
+    "time": 83,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 83,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 71,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 71,
+    "found": 6
+   }
+  },
+  "52": {
+   "sweep/normal": {
+    "time": 108,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 108,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 86,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 86,
+    "found": 6
+   }
+  },
+  "53": {
+   "sweep/normal": {
+    "time": 79,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 79,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 89,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 89,
+    "found": 6
+   }
+  },
+  "54": {
+   "sweep/normal": {
+    "time": 155,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 155,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 99,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 133,
+    "found": 6
+   }
+  },
+  "55": {
+   "sweep/normal": {
+    "time": 96,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 131,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 94,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 148,
+    "found": 6
+   }
+  },
+  "56": {
+   "sweep/normal": {
+    "time": 104,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 113,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 113,
+    "found": 6
+   }
+  },
+  "57": {
+   "sweep/normal": {
+    "time": 169,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 169,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 165,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 167,
+    "found": 6
+   }
+  },
+  "58": {
+   "sweep/normal": {
+    "time": 51,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 51,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 85,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 85,
+    "found": 6
+   }
+  },
+  "59": {
+   "sweep/normal": {
+    "time": 102,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 102,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 140,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 140,
+    "found": 6
+   }
+  },
+  "60": {
+   "sweep/normal": {
+    "time": 102,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 131,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 66,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 66,
+    "found": 6
+   }
+  },
+  "61": {
+   "sweep/normal": {
+    "time": 70,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 70,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 65,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 65,
+    "found": 6
+   }
+  },
+  "62": {
+   "sweep/normal": {
+    "time": 157,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 137,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 145,
+    "found": 6
+   }
+  },
+  "63": {
+   "sweep/normal": {
+    "time": 131,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 131,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 125,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 154,
+    "found": 6
+   }
+  },
+  "64": {
+   "sweep/normal": {
+    "time": 123,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 142,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 128,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 154,
+    "found": 6
+   }
+  },
+  "65": {
+   "sweep/normal": {
+    "time": 68,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 68,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 80,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 80,
+    "found": 6
+   }
+  },
+  "66": {
+   "sweep/normal": {
+    "time": 128,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 128,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 96,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 96,
+    "found": 6
+   }
+  },
+  "67": {
+   "sweep/normal": {
+    "time": 96,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 93,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 96,
+    "found": 6
+   }
+  },
+  "68": {
+   "sweep/normal": {
+    "time": 169,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 169,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 107,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 135,
+    "found": 6
+   }
+  },
+  "69": {
+   "sweep/normal": {
+    "time": 103,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 103,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 90,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 106,
+    "found": 6
+   }
+  },
+  "70": {
+   "sweep/normal": {
+    "time": 151,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 156,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 168,
+    "found": 6
+   }
+  },
+  "71": {
+   "sweep/normal": {
+    "time": 165,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 131,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 137,
+    "found": 6
+   }
+  },
+  "72": {
+   "sweep/normal": {
+    "time": 136,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 87,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 119,
+    "found": 6
+   }
+  },
+  "73": {
+   "sweep/normal": {
+    "time": 171,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 171,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 97,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 97,
+    "found": 6
+   }
+  },
+  "74": {
+   "sweep/normal": {
+    "time": 113,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 119,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 46,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 46,
+    "found": 6
+   }
+  },
+  "75": {
+   "sweep/normal": {
+    "time": 105,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 105,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 116,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 138,
+    "found": 6
+   }
+  },
+  "76": {
+   "sweep/normal": {
+    "time": 96,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 96,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 108,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 114,
+    "found": 6
+   }
+  },
+  "77": {
+   "sweep/normal": {
+    "time": 140,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 140,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 71,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 71,
+    "found": 6
+   }
+  },
+  "78": {
+   "sweep/normal": {
+    "time": 147,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 112,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 112,
+    "found": 6
+   }
+  },
+  "79": {
+   "sweep/normal": {
+    "time": 107,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 107,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 91,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 91,
+    "found": 6
+   }
+  },
+  "80": {
+   "sweep/normal": {
+    "time": 86,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 95,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 95,
+    "found": 6
+   }
+  },
+  "81": {
+   "sweep/normal": {
+    "time": 86,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 86,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 74,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 74,
+    "found": 6
+   }
+  },
+  "82": {
+   "sweep/normal": {
+    "time": 157,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 157,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 119,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 123,
+    "found": 6
+   }
+  },
+  "83": {
+   "sweep/normal": {
+    "time": 142,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 102,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 102,
+    "found": 6
+   }
+  },
+  "84": {
+   "sweep/normal": {
+    "time": 119,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 119,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 97,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 123,
+    "found": 6
+   }
+  },
+  "85": {
+   "sweep/normal": {
+    "time": 153,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 159,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 153,
+    "found": 6
+   }
+  },
+  "86": {
+   "sweep/normal": {
+    "time": 113,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 95,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 95,
+    "found": 6
+   }
+  },
+  "87": {
+   "sweep/normal": {
+    "time": 69,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 69,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 70,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 70,
+    "found": 6
+   }
+  },
+  "88": {
+   "sweep/normal": {
+    "time": 156,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 156,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 116,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 129,
+    "found": 6
+   }
+  },
+  "89": {
+   "sweep/normal": {
+    "time": 134,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 134,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 112,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 130,
+    "found": 6
+   }
+  },
+  "90": {
+   "sweep/normal": {
+    "time": 123,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 135,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 111,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 151,
+    "found": 6
+   }
+  },
+  "91": {
+   "sweep/normal": {
+    "time": 101,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 5
+   },
+   "greedy/normal": {
+    "time": 97,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 104,
+    "found": 6
+   }
+  },
+  "92": {
+   "sweep/normal": {
+    "time": 84,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 84,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 71,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 71,
+    "found": 6
+   }
+  },
+  "93": {
+   "sweep/normal": {
+    "time": 85,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 85,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 78,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 78,
+    "found": 6
+   }
+  },
+  "94": {
+   "sweep/normal": {
+    "time": 113,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 113,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 100,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 100,
+    "found": 6
+   }
+  },
+  "95": {
+   "sweep/normal": {
+    "time": 115,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 109,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 117,
+    "found": 6
+   }
+  },
+  "96": {
+   "sweep/normal": {
+    "time": 124,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 139,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 87,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 119,
+    "found": 6
+   }
+  },
+  "97": {
+   "sweep/normal": {
+    "time": 114,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 114,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 100,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 100,
+    "found": 6
+   }
+  },
+  "98": {
+   "sweep/normal": {
+    "time": 109,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": 109,
+    "found": 6
+   },
+   "greedy/normal": {
+    "time": 101,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 169,
+    "found": 6
+   }
+  },
+  "99": {
+   "sweep/normal": {
+    "time": 191,
+    "found": 6
+   },
+   "sweep/drone_lost": {
+    "time": null,
+    "found": 4
+   },
+   "greedy/normal": {
+    "time": 108,
+    "found": 6
+   },
+   "greedy/drone_lost": {
+    "time": 114,
+    "found": 6
+   }
+  }
+ },
+ "paired_normal": {
+  "n_both": 100,
+  "greedy_faster": 65,
+  "median_saving": 12.0
+ },
+ "paired_drone_lost": {
+  "n_both": 58,
+  "greedy_faster": 30,
+  "median_saving": 3.0
+ }
+}

@@ -1,0 +1,1162 @@
+{
+ "seeds": 100,
+ "baseline": "sweep_insert",
+ "summary": {
+  "sweep_append/nominal": {
+   "median": 109.5,
+   "all_found": 100
+  },
+  "sweep_append/lost": {
+   "median": 129.0,
+   "all_found": 100
+  },
+  "sweep_append/dropout": {
+   "median": 120.0,
+   "all_found": 100
+  },
+  "sweep_insert/nominal": {
+   "median": 109.5,
+   "all_found": 100
+  },
+  "sweep_insert/lost": {
+   "median": 125.0,
+   "all_found": 100
+  },
+  "sweep_insert/dropout": {
+   "median": 120.0,
+   "all_found": 100
+  },
+  "adaptive/nominal": {
+   "median": 104.0,
+   "all_found": 100
+  },
+  "adaptive/lost": {
+   "median": 114.0,
+   "all_found": 100
+  },
+  "adaptive/dropout": {
+   "median": 114.0,
+   "all_found": 100
+  }
+ },
+ "paired_vs_baseline": {
+  "nominal": {
+   "adaptive_faster": 54,
+   "ties": 2,
+   "median_saving": 3.5
+  },
+  "lost": {
+   "adaptive_faster": 58,
+   "ties": 1,
+   "median_saving": 10.5
+  },
+  "dropout": {
+   "adaptive_faster": 63,
+   "ties": 4,
+   "median_saving": 9.5
+  }
+ },
+ "G0_bar_met": true,
+ "per_seed": {
+  "0": {
+   "sweep_append/nominal": 102,
+   "sweep_append/lost": 102,
+   "sweep_append/dropout": 102,
+   "sweep_insert/nominal": 102,
+   "sweep_insert/lost": 102,
+   "sweep_insert/dropout": 102,
+   "adaptive/nominal": 90,
+   "adaptive/lost": 90,
+   "adaptive/dropout": 90
+  },
+  "1": {
+   "sweep_append/nominal": 69,
+   "sweep_append/lost": 69,
+   "sweep_append/dropout": 69,
+   "sweep_insert/nominal": 69,
+   "sweep_insert/lost": 69,
+   "sweep_insert/dropout": 69,
+   "adaptive/nominal": 73,
+   "adaptive/lost": 73,
+   "adaptive/dropout": 73
+  },
+  "2": {
+   "sweep_append/nominal": 138,
+   "sweep_append/lost": 138,
+   "sweep_append/dropout": 138,
+   "sweep_insert/nominal": 138,
+   "sweep_insert/lost": 138,
+   "sweep_insert/dropout": 138,
+   "adaptive/nominal": 143,
+   "adaptive/lost": 147,
+   "adaptive/dropout": 137
+  },
+  "3": {
+   "sweep_append/nominal": 132,
+   "sweep_append/lost": 132,
+   "sweep_append/dropout": 132,
+   "sweep_insert/nominal": 132,
+   "sweep_insert/lost": 132,
+   "sweep_insert/dropout": 132,
+   "adaptive/nominal": 95,
+   "adaptive/lost": 95,
+   "adaptive/dropout": 95
+  },
+  "4": {
+   "sweep_append/nominal": 96,
+   "sweep_append/lost": 130,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 96,
+   "sweep_insert/lost": 108,
+   "sweep_insert/dropout": 108,
+   "adaptive/nominal": 103,
+   "adaptive/lost": 103,
+   "adaptive/dropout": 103
+  },
+  "5": {
+   "sweep_append/nominal": 101,
+   "sweep_append/lost": 101,
+   "sweep_append/dropout": 101,
+   "sweep_insert/nominal": 101,
+   "sweep_insert/lost": 101,
+   "sweep_insert/dropout": 101,
+   "adaptive/nominal": 64,
+   "adaptive/lost": 64,
+   "adaptive/dropout": 64
+  },
+  "6": {
+   "sweep_append/nominal": 108,
+   "sweep_append/lost": 108,
+   "sweep_append/dropout": 108,
+   "sweep_insert/nominal": 108,
+   "sweep_insert/lost": 150,
+   "sweep_insert/dropout": 130,
+   "adaptive/nominal": 117,
+   "adaptive/lost": 137,
+   "adaptive/dropout": 128
+  },
+  "7": {
+   "sweep_append/nominal": 111,
+   "sweep_append/lost": 137,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 111,
+   "sweep_insert/lost": 137,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 107,
+   "adaptive/lost": 114,
+   "adaptive/dropout": 114
+  },
+  "8": {
+   "sweep_append/nominal": 118,
+   "sweep_append/lost": 118,
+   "sweep_append/dropout": 118,
+   "sweep_insert/nominal": 118,
+   "sweep_insert/lost": 109,
+   "sweep_insert/dropout": 109,
+   "adaptive/nominal": 130,
+   "adaptive/lost": 130,
+   "adaptive/dropout": 130
+  },
+  "9": {
+   "sweep_append/nominal": 102,
+   "sweep_append/lost": 102,
+   "sweep_append/dropout": 102,
+   "sweep_insert/nominal": 102,
+   "sweep_insert/lost": 99,
+   "sweep_insert/dropout": 99,
+   "adaptive/nominal": 118,
+   "adaptive/lost": 120,
+   "adaptive/dropout": 120
+  },
+  "10": {
+   "sweep_append/nominal": 125,
+   "sweep_append/lost": 125,
+   "sweep_append/dropout": 125,
+   "sweep_insert/nominal": 125,
+   "sweep_insert/lost": 125,
+   "sweep_insert/dropout": 125,
+   "adaptive/nominal": 136,
+   "adaptive/lost": 140,
+   "adaptive/dropout": 120
+  },
+  "11": {
+   "sweep_append/nominal": 229,
+   "sweep_append/lost": 229,
+   "sweep_append/dropout": 229,
+   "sweep_insert/nominal": 229,
+   "sweep_insert/lost": 229,
+   "sweep_insert/dropout": 229,
+   "adaptive/nominal": 104,
+   "adaptive/lost": 104,
+   "adaptive/dropout": 104
+  },
+  "12": {
+   "sweep_append/nominal": 129,
+   "sweep_append/lost": 164,
+   "sweep_append/dropout": 134,
+   "sweep_insert/nominal": 129,
+   "sweep_insert/lost": 164,
+   "sweep_insert/dropout": 134,
+   "adaptive/nominal": 77,
+   "adaptive/lost": 77,
+   "adaptive/dropout": 77
+  },
+  "13": {
+   "sweep_append/nominal": 154,
+   "sweep_append/lost": 154,
+   "sweep_append/dropout": 154,
+   "sweep_insert/nominal": 154,
+   "sweep_insert/lost": 183,
+   "sweep_insert/dropout": 154,
+   "adaptive/nominal": 148,
+   "adaptive/lost": 132,
+   "adaptive/dropout": 132
+  },
+  "14": {
+   "sweep_append/nominal": 107,
+   "sweep_append/lost": 171,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 107,
+   "sweep_insert/lost": 123,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 151,
+   "adaptive/lost": 151,
+   "adaptive/dropout": 151
+  },
+  "15": {
+   "sweep_append/nominal": 126,
+   "sweep_append/lost": 133,
+   "sweep_append/dropout": 130,
+   "sweep_insert/nominal": 126,
+   "sweep_insert/lost": 133,
+   "sweep_insert/dropout": 130,
+   "adaptive/nominal": 119,
+   "adaptive/lost": 119,
+   "adaptive/dropout": 119
+  },
+  "16": {
+   "sweep_append/nominal": 137,
+   "sweep_append/lost": 304,
+   "sweep_append/dropout": 274,
+   "sweep_insert/nominal": 137,
+   "sweep_insert/lost": 146,
+   "sweep_insert/dropout": 146,
+   "adaptive/nominal": 127,
+   "adaptive/lost": 133,
+   "adaptive/dropout": 127
+  },
+  "17": {
+   "sweep_append/nominal": 97,
+   "sweep_append/lost": 133,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 97,
+   "sweep_insert/lost": 115,
+   "sweep_insert/dropout": 115,
+   "adaptive/nominal": 96,
+   "adaptive/lost": 123,
+   "adaptive/dropout": 120
+  },
+  "18": {
+   "sweep_append/nominal": 30,
+   "sweep_append/lost": 30,
+   "sweep_append/dropout": 30,
+   "sweep_insert/nominal": 30,
+   "sweep_insert/lost": 30,
+   "sweep_insert/dropout": 30,
+   "adaptive/nominal": 40,
+   "adaptive/lost": 40,
+   "adaptive/dropout": 40
+  },
+  "19": {
+   "sweep_append/nominal": 120,
+   "sweep_append/lost": 123,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 120,
+   "sweep_insert/lost": 123,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 102,
+   "adaptive/lost": 146,
+   "adaptive/dropout": 120
+  },
+  "20": {
+   "sweep_append/nominal": 85,
+   "sweep_append/lost": 135,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 85,
+   "sweep_insert/lost": 125,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 129,
+   "adaptive/lost": 141,
+   "adaptive/dropout": 125
+  },
+  "21": {
+   "sweep_append/nominal": 181,
+   "sweep_append/lost": 129,
+   "sweep_append/dropout": 129,
+   "sweep_insert/nominal": 181,
+   "sweep_insert/lost": 157,
+   "sweep_insert/dropout": 157,
+   "adaptive/nominal": 128,
+   "adaptive/lost": 128,
+   "adaptive/dropout": 128
+  },
+  "22": {
+   "sweep_append/nominal": 99,
+   "sweep_append/lost": 130,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 99,
+   "sweep_insert/lost": 111,
+   "sweep_insert/dropout": 111,
+   "adaptive/nominal": 116,
+   "adaptive/lost": 125,
+   "adaptive/dropout": 121
+  },
+  "23": {
+   "sweep_append/nominal": 130,
+   "sweep_append/lost": 130,
+   "sweep_append/dropout": 130,
+   "sweep_insert/nominal": 130,
+   "sweep_insert/lost": 130,
+   "sweep_insert/dropout": 130,
+   "adaptive/nominal": 108,
+   "adaptive/lost": 146,
+   "adaptive/dropout": 120
+  },
+  "24": {
+   "sweep_append/nominal": 98,
+   "sweep_append/lost": 164,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 98,
+   "sweep_insert/lost": 114,
+   "sweep_insert/dropout": 114,
+   "adaptive/nominal": 105,
+   "adaptive/lost": 105,
+   "adaptive/dropout": 105
+  },
+  "25": {
+   "sweep_append/nominal": 84,
+   "sweep_append/lost": 128,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 84,
+   "sweep_insert/lost": 128,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 114,
+   "adaptive/lost": 114,
+   "adaptive/dropout": 114
+  },
+  "26": {
+   "sweep_append/nominal": 88,
+   "sweep_append/lost": 122,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 88,
+   "sweep_insert/lost": 122,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 110,
+   "adaptive/lost": 114,
+   "adaptive/dropout": 120
+  },
+  "27": {
+   "sweep_append/nominal": 156,
+   "sweep_append/lost": 156,
+   "sweep_append/dropout": 156,
+   "sweep_insert/nominal": 156,
+   "sweep_insert/lost": 156,
+   "sweep_insert/dropout": 156,
+   "adaptive/nominal": 122,
+   "adaptive/lost": 182,
+   "adaptive/dropout": 122
+  },
+  "28": {
+   "sweep_append/nominal": 114,
+   "sweep_append/lost": 114,
+   "sweep_append/dropout": 114,
+   "sweep_insert/nominal": 114,
+   "sweep_insert/lost": 114,
+   "sweep_insert/dropout": 114,
+   "adaptive/nominal": 103,
+   "adaptive/lost": 103,
+   "adaptive/dropout": 103
+  },
+  "29": {
+   "sweep_append/nominal": 114,
+   "sweep_append/lost": 154,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 114,
+   "sweep_insert/lost": 138,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 154,
+   "adaptive/lost": 148,
+   "adaptive/dropout": 154
+  },
+  "30": {
+   "sweep_append/nominal": 120,
+   "sweep_append/lost": 172,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 120,
+   "sweep_insert/lost": 120,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 124,
+   "adaptive/lost": 152,
+   "adaptive/dropout": 124
+  },
+  "31": {
+   "sweep_append/nominal": 70,
+   "sweep_append/lost": 70,
+   "sweep_append/dropout": 70,
+   "sweep_insert/nominal": 70,
+   "sweep_insert/lost": 70,
+   "sweep_insert/dropout": 70,
+   "adaptive/nominal": 75,
+   "adaptive/lost": 75,
+   "adaptive/dropout": 75
+  },
+  "32": {
+   "sweep_append/nominal": 114,
+   "sweep_append/lost": 171,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 114,
+   "sweep_insert/lost": 120,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 104,
+   "adaptive/lost": 104,
+   "adaptive/dropout": 104
+  },
+  "33": {
+   "sweep_append/nominal": 128,
+   "sweep_append/lost": 234,
+   "sweep_append/dropout": 176,
+   "sweep_insert/nominal": 128,
+   "sweep_insert/lost": 168,
+   "sweep_insert/dropout": 146,
+   "adaptive/nominal": 148,
+   "adaptive/lost": 168,
+   "adaptive/dropout": 168
+  },
+  "34": {
+   "sweep_append/nominal": 82,
+   "sweep_append/lost": 127,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 82,
+   "sweep_insert/lost": 127,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 120,
+   "adaptive/lost": 147,
+   "adaptive/dropout": 120
+  },
+  "35": {
+   "sweep_append/nominal": 72,
+   "sweep_append/lost": 72,
+   "sweep_append/dropout": 72,
+   "sweep_insert/nominal": 72,
+   "sweep_insert/lost": 72,
+   "sweep_insert/dropout": 72,
+   "adaptive/nominal": 78,
+   "adaptive/lost": 78,
+   "adaptive/dropout": 78
+  },
+  "36": {
+   "sweep_append/nominal": 95,
+   "sweep_append/lost": 132,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 95,
+   "sweep_insert/lost": 132,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 96,
+   "adaptive/lost": 96,
+   "adaptive/dropout": 96
+  },
+  "37": {
+   "sweep_append/nominal": 115,
+   "sweep_append/lost": 115,
+   "sweep_append/dropout": 115,
+   "sweep_insert/nominal": 115,
+   "sweep_insert/lost": 185,
+   "sweep_insert/dropout": 173,
+   "adaptive/nominal": 125,
+   "adaptive/lost": 160,
+   "adaptive/dropout": 145
+  },
+  "38": {
+   "sweep_append/nominal": 79,
+   "sweep_append/lost": 79,
+   "sweep_append/dropout": 79,
+   "sweep_insert/nominal": 79,
+   "sweep_insert/lost": 79,
+   "sweep_insert/dropout": 79,
+   "adaptive/nominal": 98,
+   "adaptive/lost": 141,
+   "adaptive/dropout": 120
+  },
+  "39": {
+   "sweep_append/nominal": 115,
+   "sweep_append/lost": 111,
+   "sweep_append/dropout": 111,
+   "sweep_insert/nominal": 115,
+   "sweep_insert/lost": 111,
+   "sweep_insert/dropout": 111,
+   "adaptive/nominal": 141,
+   "adaptive/lost": 141,
+   "adaptive/dropout": 141
+  },
+  "40": {
+   "sweep_append/nominal": 104,
+   "sweep_append/lost": 146,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 104,
+   "sweep_insert/lost": 153,
+   "sweep_insert/dropout": 141,
+   "adaptive/nominal": 107,
+   "adaptive/lost": 107,
+   "adaptive/dropout": 107
+  },
+  "41": {
+   "sweep_append/nominal": 127,
+   "sweep_append/lost": 155,
+   "sweep_append/dropout": 141,
+   "sweep_insert/nominal": 127,
+   "sweep_insert/lost": 155,
+   "sweep_insert/dropout": 141,
+   "adaptive/nominal": 95,
+   "adaptive/lost": 110,
+   "adaptive/dropout": 110
+  },
+  "42": {
+   "sweep_append/nominal": 117,
+   "sweep_append/lost": 159,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 117,
+   "sweep_insert/lost": 147,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 133,
+   "adaptive/lost": 184,
+   "adaptive/dropout": 138
+  },
+  "43": {
+   "sweep_append/nominal": 166,
+   "sweep_append/lost": 232,
+   "sweep_append/dropout": 210,
+   "sweep_insert/nominal": 166,
+   "sweep_insert/lost": 198,
+   "sweep_insert/dropout": 170,
+   "adaptive/nominal": 132,
+   "adaptive/lost": 132,
+   "adaptive/dropout": 132
+  },
+  "44": {
+   "sweep_append/nominal": 143,
+   "sweep_append/lost": 240,
+   "sweep_append/dropout": 143,
+   "sweep_insert/nominal": 143,
+   "sweep_insert/lost": 243,
+   "sweep_insert/dropout": 231,
+   "adaptive/nominal": 119,
+   "adaptive/lost": 135,
+   "adaptive/dropout": 120
+  },
+  "45": {
+   "sweep_append/nominal": 95,
+   "sweep_append/lost": 95,
+   "sweep_append/dropout": 95,
+   "sweep_insert/nominal": 95,
+   "sweep_insert/lost": 159,
+   "sweep_insert/dropout": 133,
+   "adaptive/nominal": 97,
+   "adaptive/lost": 97,
+   "adaptive/dropout": 97
+  },
+  "46": {
+   "sweep_append/nominal": 180,
+   "sweep_append/lost": 222,
+   "sweep_append/dropout": 170,
+   "sweep_insert/nominal": 180,
+   "sweep_insert/lost": 212,
+   "sweep_insert/dropout": 164,
+   "adaptive/nominal": 137,
+   "adaptive/lost": 145,
+   "adaptive/dropout": 145
+  },
+  "47": {
+   "sweep_append/nominal": 51,
+   "sweep_append/lost": 51,
+   "sweep_append/dropout": 51,
+   "sweep_insert/nominal": 51,
+   "sweep_insert/lost": 51,
+   "sweep_insert/dropout": 51,
+   "adaptive/nominal": 69,
+   "adaptive/lost": 69,
+   "adaptive/dropout": 69
+  },
+  "48": {
+   "sweep_append/nominal": 108,
+   "sweep_append/lost": 160,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 108,
+   "sweep_insert/lost": 136,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 85,
+   "adaptive/lost": 85,
+   "adaptive/dropout": 85
+  },
+  "49": {
+   "sweep_append/nominal": 136,
+   "sweep_append/lost": 144,
+   "sweep_append/dropout": 136,
+   "sweep_insert/nominal": 136,
+   "sweep_insert/lost": 144,
+   "sweep_insert/dropout": 136,
+   "adaptive/nominal": 89,
+   "adaptive/lost": 89,
+   "adaptive/dropout": 89
+  },
+  "50": {
+   "sweep_append/nominal": 148,
+   "sweep_append/lost": 148,
+   "sweep_append/dropout": 148,
+   "sweep_insert/nominal": 148,
+   "sweep_insert/lost": 148,
+   "sweep_insert/dropout": 148,
+   "adaptive/nominal": 111,
+   "adaptive/lost": 111,
+   "adaptive/dropout": 111
+  },
+  "51": {
+   "sweep_append/nominal": 100,
+   "sweep_append/lost": 100,
+   "sweep_append/dropout": 100,
+   "sweep_insert/nominal": 100,
+   "sweep_insert/lost": 100,
+   "sweep_insert/dropout": 100,
+   "adaptive/nominal": 71,
+   "adaptive/lost": 71,
+   "adaptive/dropout": 71
+  },
+  "52": {
+   "sweep_append/nominal": 92,
+   "sweep_append/lost": 92,
+   "sweep_append/dropout": 92,
+   "sweep_insert/nominal": 92,
+   "sweep_insert/lost": 92,
+   "sweep_insert/dropout": 92,
+   "adaptive/nominal": 86,
+   "adaptive/lost": 86,
+   "adaptive/dropout": 86
+  },
+  "53": {
+   "sweep_append/nominal": 77,
+   "sweep_append/lost": 77,
+   "sweep_append/dropout": 77,
+   "sweep_insert/nominal": 77,
+   "sweep_insert/lost": 77,
+   "sweep_insert/dropout": 77,
+   "adaptive/nominal": 89,
+   "adaptive/lost": 89,
+   "adaptive/dropout": 89
+  },
+  "54": {
+   "sweep_append/nominal": 155,
+   "sweep_append/lost": 155,
+   "sweep_append/dropout": 155,
+   "sweep_insert/nominal": 155,
+   "sweep_insert/lost": 155,
+   "sweep_insert/dropout": 155,
+   "adaptive/nominal": 99,
+   "adaptive/lost": 125,
+   "adaptive/dropout": 120
+  },
+  "55": {
+   "sweep_append/nominal": 94,
+   "sweep_append/lost": 122,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 94,
+   "sweep_insert/lost": 122,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 94,
+   "adaptive/lost": 154,
+   "adaptive/dropout": 120
+  },
+  "56": {
+   "sweep_append/nominal": 102,
+   "sweep_append/lost": 133,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 102,
+   "sweep_insert/lost": 133,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 113,
+   "adaptive/lost": 113,
+   "adaptive/dropout": 113
+  },
+  "57": {
+   "sweep_append/nominal": 155,
+   "sweep_append/lost": 155,
+   "sweep_append/dropout": 155,
+   "sweep_insert/nominal": 155,
+   "sweep_insert/lost": 155,
+   "sweep_insert/dropout": 155,
+   "adaptive/nominal": 165,
+   "adaptive/lost": 167,
+   "adaptive/dropout": 167
+  },
+  "58": {
+   "sweep_append/nominal": 51,
+   "sweep_append/lost": 51,
+   "sweep_append/dropout": 51,
+   "sweep_insert/nominal": 51,
+   "sweep_insert/lost": 51,
+   "sweep_insert/dropout": 51,
+   "adaptive/nominal": 85,
+   "adaptive/lost": 85,
+   "adaptive/dropout": 85
+  },
+  "59": {
+   "sweep_append/nominal": 102,
+   "sweep_append/lost": 102,
+   "sweep_append/dropout": 102,
+   "sweep_insert/nominal": 102,
+   "sweep_insert/lost": 102,
+   "sweep_insert/dropout": 102,
+   "adaptive/nominal": 140,
+   "adaptive/lost": 140,
+   "adaptive/dropout": 140
+  },
+  "60": {
+   "sweep_append/nominal": 102,
+   "sweep_append/lost": 131,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 102,
+   "sweep_insert/lost": 131,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 66,
+   "adaptive/lost": 66,
+   "adaptive/dropout": 66
+  },
+  "61": {
+   "sweep_append/nominal": 47,
+   "sweep_append/lost": 47,
+   "sweep_append/dropout": 47,
+   "sweep_insert/nominal": 47,
+   "sweep_insert/lost": 47,
+   "sweep_insert/dropout": 47,
+   "adaptive/nominal": 65,
+   "adaptive/lost": 65,
+   "adaptive/dropout": 65
+  },
+  "62": {
+   "sweep_append/nominal": 141,
+   "sweep_append/lost": 261,
+   "sweep_append/dropout": 141,
+   "sweep_insert/nominal": 141,
+   "sweep_insert/lost": 207,
+   "sweep_insert/dropout": 195,
+   "adaptive/nominal": 137,
+   "adaptive/lost": 145,
+   "adaptive/dropout": 139
+  },
+  "63": {
+   "sweep_append/nominal": 129,
+   "sweep_append/lost": 129,
+   "sweep_append/dropout": 129,
+   "sweep_insert/nominal": 129,
+   "sweep_insert/lost": 179,
+   "sweep_insert/dropout": 161,
+   "adaptive/nominal": 125,
+   "adaptive/lost": 154,
+   "adaptive/dropout": 147
+  },
+  "64": {
+   "sweep_append/nominal": 122,
+   "sweep_append/lost": 122,
+   "sweep_append/dropout": 122,
+   "sweep_insert/nominal": 122,
+   "sweep_insert/lost": 122,
+   "sweep_insert/dropout": 122,
+   "adaptive/nominal": 128,
+   "adaptive/lost": 128,
+   "adaptive/dropout": 128
+  },
+  "65": {
+   "sweep_append/nominal": 66,
+   "sweep_append/lost": 66,
+   "sweep_append/dropout": 66,
+   "sweep_insert/nominal": 66,
+   "sweep_insert/lost": 66,
+   "sweep_insert/dropout": 66,
+   "adaptive/nominal": 80,
+   "adaptive/lost": 80,
+   "adaptive/dropout": 80
+  },
+  "66": {
+   "sweep_append/nominal": 126,
+   "sweep_append/lost": 126,
+   "sweep_append/dropout": 126,
+   "sweep_insert/nominal": 126,
+   "sweep_insert/lost": 126,
+   "sweep_insert/dropout": 126,
+   "adaptive/nominal": 96,
+   "adaptive/lost": 96,
+   "adaptive/dropout": 96
+  },
+  "67": {
+   "sweep_append/nominal": 96,
+   "sweep_append/lost": 128,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 96,
+   "sweep_insert/lost": 112,
+   "sweep_insert/dropout": 112,
+   "adaptive/nominal": 93,
+   "adaptive/lost": 96,
+   "adaptive/dropout": 96
+  },
+  "68": {
+   "sweep_append/nominal": 159,
+   "sweep_append/lost": 159,
+   "sweep_append/dropout": 159,
+   "sweep_insert/nominal": 159,
+   "sweep_insert/lost": 185,
+   "sweep_insert/dropout": 175,
+   "adaptive/nominal": 107,
+   "adaptive/lost": 107,
+   "adaptive/dropout": 107
+  },
+  "69": {
+   "sweep_append/nominal": 99,
+   "sweep_append/lost": 99,
+   "sweep_append/dropout": 99,
+   "sweep_insert/nominal": 99,
+   "sweep_insert/lost": 99,
+   "sweep_insert/dropout": 99,
+   "adaptive/nominal": 90,
+   "adaptive/lost": 106,
+   "adaptive/dropout": 106
+  },
+  "70": {
+   "sweep_append/nominal": 135,
+   "sweep_append/lost": 185,
+   "sweep_append/dropout": 169,
+   "sweep_insert/nominal": 135,
+   "sweep_insert/lost": 235,
+   "sweep_insert/dropout": 217,
+   "adaptive/nominal": 156,
+   "adaptive/lost": 168,
+   "adaptive/dropout": 166
+  },
+  "71": {
+   "sweep_append/nominal": 165,
+   "sweep_append/lost": 165,
+   "sweep_append/dropout": 165,
+   "sweep_insert/nominal": 165,
+   "sweep_insert/lost": 165,
+   "sweep_insert/dropout": 165,
+   "adaptive/nominal": 131,
+   "adaptive/lost": 137,
+   "adaptive/dropout": 126
+  },
+  "72": {
+   "sweep_append/nominal": 122,
+   "sweep_append/lost": 188,
+   "sweep_append/dropout": 171,
+   "sweep_insert/nominal": 122,
+   "sweep_insert/lost": 132,
+   "sweep_insert/dropout": 132,
+   "adaptive/nominal": 87,
+   "adaptive/lost": 119,
+   "adaptive/dropout": 119
+  },
+  "73": {
+   "sweep_append/nominal": 149,
+   "sweep_append/lost": 149,
+   "sweep_append/dropout": 149,
+   "sweep_insert/nominal": 149,
+   "sweep_insert/lost": 149,
+   "sweep_insert/dropout": 149,
+   "adaptive/nominal": 97,
+   "adaptive/lost": 97,
+   "adaptive/dropout": 97
+  },
+  "74": {
+   "sweep_append/nominal": 109,
+   "sweep_append/lost": 117,
+   "sweep_append/dropout": 117,
+   "sweep_insert/nominal": 109,
+   "sweep_insert/lost": 117,
+   "sweep_insert/dropout": 117,
+   "adaptive/nominal": 46,
+   "adaptive/lost": 46,
+   "adaptive/dropout": 46
+  },
+  "75": {
+   "sweep_append/nominal": 105,
+   "sweep_append/lost": 105,
+   "sweep_append/dropout": 105,
+   "sweep_insert/nominal": 105,
+   "sweep_insert/lost": 105,
+   "sweep_insert/dropout": 105,
+   "adaptive/nominal": 116,
+   "adaptive/lost": 138,
+   "adaptive/dropout": 138
+  },
+  "76": {
+   "sweep_append/nominal": 96,
+   "sweep_append/lost": 96,
+   "sweep_append/dropout": 96,
+   "sweep_insert/nominal": 96,
+   "sweep_insert/lost": 133,
+   "sweep_insert/dropout": 120,
+   "adaptive/nominal": 108,
+   "adaptive/lost": 114,
+   "adaptive/dropout": 114
+  },
+  "77": {
+   "sweep_append/nominal": 114,
+   "sweep_append/lost": 114,
+   "sweep_append/dropout": 114,
+   "sweep_insert/nominal": 114,
+   "sweep_insert/lost": 114,
+   "sweep_insert/dropout": 114,
+   "adaptive/nominal": 71,
+   "adaptive/lost": 71,
+   "adaptive/dropout": 71
+  },
+  "78": {
+   "sweep_append/nominal": 129,
+   "sweep_append/lost": 153,
+   "sweep_append/dropout": 135,
+   "sweep_insert/nominal": 129,
+   "sweep_insert/lost": 137,
+   "sweep_insert/dropout": 137,
+   "adaptive/nominal": 112,
+   "adaptive/lost": 112,
+   "adaptive/dropout": 112
+  },
+  "79": {
+   "sweep_append/nominal": 107,
+   "sweep_append/lost": 107,
+   "sweep_append/dropout": 107,
+   "sweep_insert/nominal": 107,
+   "sweep_insert/lost": 107,
+   "sweep_insert/dropout": 107,
+   "adaptive/nominal": 91,
+   "adaptive/lost": 91,
+   "adaptive/dropout": 91
+  },
+  "80": {
+   "sweep_append/nominal": 83,
+   "sweep_append/lost": 143,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 83,
+   "sweep_insert/lost": 117,
+   "sweep_insert/dropout": 117,
+   "adaptive/nominal": 95,
+   "adaptive/lost": 95,
+   "adaptive/dropout": 95
+  },
+  "81": {
+   "sweep_append/nominal": 86,
+   "sweep_append/lost": 86,
+   "sweep_append/dropout": 86,
+   "sweep_insert/nominal": 86,
+   "sweep_insert/lost": 86,
+   "sweep_insert/dropout": 86,
+   "adaptive/nominal": 74,
+   "adaptive/lost": 74,
+   "adaptive/dropout": 74
+  },
+  "82": {
+   "sweep_append/nominal": 157,
+   "sweep_append/lost": 157,
+   "sweep_append/dropout": 157,
+   "sweep_insert/nominal": 157,
+   "sweep_insert/lost": 209,
+   "sweep_insert/dropout": 199,
+   "adaptive/nominal": 119,
+   "adaptive/lost": 123,
+   "adaptive/dropout": 119
+  },
+  "83": {
+   "sweep_append/nominal": 142,
+   "sweep_append/lost": 134,
+   "sweep_append/dropout": 134,
+   "sweep_insert/nominal": 142,
+   "sweep_insert/lost": 112,
+   "sweep_insert/dropout": 112,
+   "adaptive/nominal": 102,
+   "adaptive/lost": 102,
+   "adaptive/dropout": 102
+  },
+  "84": {
+   "sweep_append/nominal": 103,
+   "sweep_append/lost": 103,
+   "sweep_append/dropout": 103,
+   "sweep_insert/nominal": 103,
+   "sweep_insert/lost": 103,
+   "sweep_insert/dropout": 103,
+   "adaptive/nominal": 97,
+   "adaptive/lost": 123,
+   "adaptive/dropout": 123
+  },
+  "85": {
+   "sweep_append/nominal": 153,
+   "sweep_append/lost": 157,
+   "sweep_append/dropout": 157,
+   "sweep_insert/nominal": 153,
+   "sweep_insert/lost": 135,
+   "sweep_insert/dropout": 135,
+   "adaptive/nominal": 159,
+   "adaptive/lost": 155,
+   "adaptive/dropout": 151
+  },
+  "86": {
+   "sweep_append/nominal": 96,
+   "sweep_append/lost": 124,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 96,
+   "sweep_insert/lost": 112,
+   "sweep_insert/dropout": 112,
+   "adaptive/nominal": 95,
+   "adaptive/lost": 95,
+   "adaptive/dropout": 95
+  },
+  "87": {
+   "sweep_append/nominal": 54,
+   "sweep_append/lost": 54,
+   "sweep_append/dropout": 54,
+   "sweep_insert/nominal": 54,
+   "sweep_insert/lost": 54,
+   "sweep_insert/dropout": 54,
+   "adaptive/nominal": 70,
+   "adaptive/lost": 70,
+   "adaptive/dropout": 70
+  },
+  "88": {
+   "sweep_append/nominal": 146,
+   "sweep_append/lost": 146,
+   "sweep_append/dropout": 146,
+   "sweep_insert/nominal": 146,
+   "sweep_insert/lost": 146,
+   "sweep_insert/dropout": 146,
+   "adaptive/nominal": 116,
+   "adaptive/lost": 116,
+   "adaptive/dropout": 116
+  },
+  "89": {
+   "sweep_append/nominal": 134,
+   "sweep_append/lost": 134,
+   "sweep_append/dropout": 134,
+   "sweep_insert/nominal": 134,
+   "sweep_insert/lost": 134,
+   "sweep_insert/dropout": 134,
+   "adaptive/nominal": 112,
+   "adaptive/lost": 130,
+   "adaptive/dropout": 130
+  },
+  "90": {
+   "sweep_append/nominal": 123,
+   "sweep_append/lost": 125,
+   "sweep_append/dropout": 125,
+   "sweep_insert/nominal": 123,
+   "sweep_insert/lost": 125,
+   "sweep_insert/dropout": 125,
+   "adaptive/nominal": 111,
+   "adaptive/lost": 151,
+   "adaptive/dropout": 120
+  },
+  "91": {
+   "sweep_append/nominal": 97,
+   "sweep_append/lost": 113,
+   "sweep_append/dropout": 113,
+   "sweep_insert/nominal": 97,
+   "sweep_insert/lost": 113,
+   "sweep_insert/dropout": 113,
+   "adaptive/nominal": 97,
+   "adaptive/lost": 150,
+   "adaptive/dropout": 120
+  },
+  "92": {
+   "sweep_append/nominal": 84,
+   "sweep_append/lost": 84,
+   "sweep_append/dropout": 84,
+   "sweep_insert/nominal": 84,
+   "sweep_insert/lost": 84,
+   "sweep_insert/dropout": 84,
+   "adaptive/nominal": 71,
+   "adaptive/lost": 71,
+   "adaptive/dropout": 71
+  },
+  "93": {
+   "sweep_append/nominal": 75,
+   "sweep_append/lost": 75,
+   "sweep_append/dropout": 75,
+   "sweep_insert/nominal": 75,
+   "sweep_insert/lost": 75,
+   "sweep_insert/dropout": 75,
+   "adaptive/nominal": 78,
+   "adaptive/lost": 78,
+   "adaptive/dropout": 78
+  },
+  "94": {
+   "sweep_append/nominal": 103,
+   "sweep_append/lost": 103,
+   "sweep_append/dropout": 103,
+   "sweep_insert/nominal": 103,
+   "sweep_insert/lost": 103,
+   "sweep_insert/dropout": 103,
+   "adaptive/nominal": 100,
+   "adaptive/lost": 100,
+   "adaptive/dropout": 100
+  },
+  "95": {
+   "sweep_append/nominal": 103,
+   "sweep_append/lost": 154,
+   "sweep_append/dropout": 120,
+   "sweep_insert/nominal": 103,
+   "sweep_insert/lost": 106,
+   "sweep_insert/dropout": 106,
+   "adaptive/nominal": 109,
+   "adaptive/lost": 109,
+   "adaptive/dropout": 109
+  },
+  "96": {
+   "sweep_append/nominal": 111,
+   "sweep_append/lost": 113,
+   "sweep_append/dropout": 113,
+   "sweep_insert/nominal": 111,
+   "sweep_insert/lost": 110,
+   "sweep_insert/dropout": 110,
+   "adaptive/nominal": 87,
+   "adaptive/lost": 135,
+   "adaptive/dropout": 119
+  },
+  "97": {
+   "sweep_append/nominal": 110,
+   "sweep_append/lost": 110,
+   "sweep_append/dropout": 110,
+   "sweep_insert/nominal": 110,
+   "sweep_insert/lost": 110,
+   "sweep_insert/dropout": 110,
+   "adaptive/nominal": 100,
+   "adaptive/lost": 100,
+   "adaptive/dropout": 100
+  },
+  "98": {
+   "sweep_append/nominal": 109,
+   "sweep_append/lost": 109,
+   "sweep_append/dropout": 109,
+   "sweep_insert/nominal": 109,
+   "sweep_insert/lost": 158,
+   "sweep_insert/dropout": 158,
+   "adaptive/nominal": 101,
+   "adaptive/lost": 169,
+   "adaptive/dropout": 120
+  },
+  "99": {
+   "sweep_append/nominal": 185,
+   "sweep_append/lost": 185,
+   "sweep_append/dropout": 185,
+   "sweep_insert/nominal": 185,
+   "sweep_insert/lost": 185,
+   "sweep_insert/dropout": 185,
+   "adaptive/nominal": 108,
+   "adaptive/lost": 114,
+   "adaptive/dropout": 114
+  }
+ }
+}
