@@ -1,4 +1,6 @@
 __pycache__/
 *.pyc
-*.npz
-v2/runs/rec/
+v2/runs/*.npz
+v2/runs/rec/*
+!v2/runs/rec/100_*_changed+lost.npz
+!v2/runs/rec/152_*_lost+radio.npz

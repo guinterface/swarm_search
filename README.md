@@ -10,15 +10,21 @@ The same team is flown with three planners, all on the same simulated aircraft a
 - **Adaptive team.** No floor plan. Each drone picks the next 3 m area of unsearched floor it can reach, weighing flight distance against areas its teammates have already claimed.
 - **Language-model planner.** The same choice is made by a language model. It is given, as text, the 12 candidate areas the adaptive rule ranks cheapest (with distance, unsearched floor and nearby teammate claims), teammate status and how many people have been reported, and answers with one area. Invalid answers fall back to the adaptive rule and are counted.
 
-![replay](v2/media/replay_radio.gif)
+![Top view of building 152: adaptive team against two preprogrammed plans](v2/media/replay_152.gif)
 
-Building 152 with an 8 m radio and drone 2 lost at 40 s: the adaptive team (left) against the two strongest preprogrammed plans. White lines join drones that can hear each other; a person turns green when its report reaches the operator. Interactive version: [`v2/replay/radio.html`](v2/replay/radio.html).
+Top view of building 152 with an 8 m radio and one drone lost at 40 s (x marks where it went down). Each drone draws its path in its own colour; dashed grey lines join drones that can hear each other or the operator. A person turns from an open orange ring to a filled green dot when its report reaches the operator at the entrance (black square). The adaptive team (left) has all six reported at 121 s; at that moment the two strongest preprogrammed plans have reported one and none, and they finish at 176 s and 203 s.
 
 ## What the team does (held-out buildings, never used to tune anything)
+
+![Buildings with every person reported against time, five planners](v2/media/fig_found_vs_time.png)
 
 - **Losing a drone with a short radio.** With an 8 m radio that does not reach every drone and one drone lost 40 s in, the team found every person within 3 minutes in 47 of 50 buildings, and in all 50 within 4 minutes. The strongest preprogrammed plans we could write reached 31 of 50 within 3 minutes. One takes over a silent teammate's rooms as soon as its plan says it should be within radio range; another waits until the teammate should have finished and hands its rooms to a fixed backup drone. Against the first of these, the adaptive team finished in time in 18 buildings where the plan did not, and the plan in 2 where the team did not.
 - **Losing a drone with full radio.** Every person found in all 50 buildings when a drone is lost 40 s into the search, with no plan and no operator input. The lost drone is noticed by heartbeat (silent for 2 s) and its area is released to the others (silent for 6 s).
 - **No wall contacts.** No drone touched a wall in any of 1,200 flights, including buildings whose doors were shut or moved after the plan was made.
+
+![Floor plan given to the baseline and the building actually flown](v2/media/fig_setup.png)
+
+How a building differs from its floor plan (building 100). The preprogrammed baseline plans on (a); the drones fly in (b), where doors the plan shows as open are shut (orange) and an opening the plan does not show is present (blue).
 
 ## Language-model planner
 
@@ -31,9 +37,13 @@ On the same 50 held-out buildings with a wrong floor plan (a shut door, an openi
 
 Its median was also below the adaptive rule's (78.5 s and 91.5 s), and it was faster than the adaptive rule in 28 and 30 of the 50 buildings. The first 10 buildings (seeds 100 to 109) were flown before this 50-building comparison was registered; the other 40 were flown after. Over 1,935 model calls, one answer was invalid and fell back to the adaptive rule. No wall contacts. The model is called only when a drone needs a new area, about once every 15 seconds per drone. Simulated time pauses while a call runs, so model latency is not counted in the search times; a real system would need the answer within that interval.
 
-![replay](v2/media/replay.gif)
+![Language-model planner against the preprogrammed plan, one point per building](v2/media/fig_llm.png)
 
-Building 100 with a wrong floor plan and drone 2 lost: preprogrammed plan, adaptive team and language-model planner. Interactive version: [`v2/replay/index.html`](v2/replay/index.html).
+Each point is one building; points below the diagonal are buildings where the language-model planner reported everyone sooner.
+
+![Top view of building 100: preprogrammed plan, adaptive team and language-model planner](v2/media/replay_100.gif)
+
+Building 100 with a wrong floor plan and one drone lost: preprogrammed plan, adaptive team and language-model planner. The language-model panel is a separate flight, since the model's answers vary from run to run.
 
 ## How it is built
 
@@ -54,9 +64,10 @@ cd v2
 python3 search3d.py --seed 100 --arm greedy --scen changed+lost --out runs/x.npz
 python3 render_search.py runs/x.npz
 python3 g2.py --seeds 100 150 --arms greedy sweep --scens lost changed --out runs/batch.json
+python3 make_figs.py --gif      # every figure on this page, from the logged runs in v2/runs
 ```
 
-Two replay pages show the planners side by side in the same building: [`v2/replay/radio.html`](v2/replay/radio.html) (short radio, one drone lost) and [`v2/replay/index.html`](v2/replay/index.html) (wrong floor plan, one drone lost, with the language-model planner; that panel is a separate flight, since the model's answers vary from run to run). Rebuild with `python3 export_replay.py <runs> --out replay/data.json && cd replay && python3 build.py` (for the radio page, `--out replay/data_radio.json` and `python3 build.py data_radio.json radio.html`).
+Two interactive 3D replay pages show the same flights in the browser: [`v2/replay/radio.html`](v2/replay/radio.html) (short radio, one drone lost) and [`v2/replay/index.html`](v2/replay/index.html) (wrong floor plan, one drone lost, with the language-model planner; that panel is a separate flight, since the model's answers vary from run to run). Rebuild with `python3 export_replay.py <runs> --out replay/data.json && cd replay && python3 build.py` (for the radio page, `--out replay/data_radio.json` and `python3 build.py data_radio.json radio.html`).
 
 ## Earlier version
 
